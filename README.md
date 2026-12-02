@@ -152,7 +152,16 @@ The connection is made once in the dashboard (Cameron): *Workers & Pages → `re
 | Build command | `npm test` |
 | Deploy command | `npx wrangler deploy` |
 | Root directory | empty |
-| Builds for non-production branches | off |
+| Preview builds (Builds for non-production branches) | off |
+
+**Pushing to the `staging` branch deploys <https://partners-staging.renaissance.rodeo>** (Cameron,
+2026-12-01), the second Worker `renaissance-rodeo-partners-staging` (`env.staging`), connected to the same
+repository in its own settings (*Workers & Pages → `renaissance-rodeo-partners-staging` → Settings →
+Builds*): branch `staging` (Branch control), build command `npm test`, deploy command
+`npx wrangler deploy --env staging`, preview builds off. It sends `X-Robots-Tag: noindex`.
+
+The way a change goes live: put it on `staging`, look at the staging host, then merge `staging` into
+`main` and push. Before starting new work, merge `main` into `staging` so the two do not drift.
 
 **A push to `main` decides what the deploy does**: `wrangler.jsonc`, `package.json` and the tests are
 all in this repository, and the build runs them with Cloudflare's deploy token for the RenaissanceRodeo
@@ -160,11 +169,11 @@ account. A changed `wrangler.jsonc` could, for example, claim renaissance.rodeo'
 Worker. `test/site.test.mjs` refuses any hostname but the two partners ones, which catches mistakes, but a
 push can change the test too: give write access only to people trusted with the live event site as well.
 
-By hand (Cameron's wrangler login), for example while Workers Builds is down, or for the staging copy:
+By hand (Cameron's wrangler login), for example while Workers Builds is down:
 
 ```sh
 npm ci && npm test
-npx wrangler deploy --env staging   # https://partners-staging.renaissance.rodeo (not auto-deployed)
+npx wrangler deploy --env staging   # https://partners-staging.renaissance.rodeo, from any branch
 npx wrangler deploy                 # production, only from a clean, up-to-date main
 ```
 
@@ -188,4 +197,5 @@ asking.** Roll back by reverting the commit and pushing, or with `npx wrangler r
   partners hostnames only;
 - `src/index.js` answers ranges with the right bytes, on both of its paths (`test/range.test.mjs`).
 
-GitHub Actions runs the same on every push and pull request (`.github/workflows/test.yml`).
+GitHub Actions runs the same on every pull request and on pushes to `main` and `staging`
+(`.github/workflows/test.yml`).
