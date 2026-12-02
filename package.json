@@ -1,0 +1,13 @@
+{
+  "name": "renaissance-rodeo-partners",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Renaissance Rodeo partner pages on partners.renaissance.rodeo: static files served by a Cloudflare Worker",
+  "scripts": {
+    "test": "node --test test/site.test.mjs test/range.test.mjs",
+    "dev": "wrangler dev --ip 0.0.0.0 --port 8789"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.1"
+  }
+}

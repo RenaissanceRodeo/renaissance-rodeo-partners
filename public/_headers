@@ -1,0 +1,18 @@
+# Sent by Cloudflare's static-asset layer with every file (README, "Headers").
+# The pages load nothing from another site: fonts are in /fonts, each page's script is a file
+# beside it, so script-src needs no 'unsafe-inline'. style-src keeps it because the pages carry
+# their CSS in <style> blocks and style="" attributes.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Content-Security-Policy: default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; manifest-src 'self'
+
+/fonts/*
+  Cache-Control: public, max-age=604800
+
+# The staging copy stays out of search results; production is left as the pages set it.
+https://partners-staging.renaissance.rodeo/*
+  X-Robots-Tag: noindex, nofollow

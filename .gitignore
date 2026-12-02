@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env
+*.secret
+*.pem
+*.key
+.scratch/
+.DS_Store
+*.swp
+__pycache__/
