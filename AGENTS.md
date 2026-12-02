@@ -11,10 +11,13 @@ safely.
   it passes, `npx wrangler deploy`. The site changes about a minute later. There is no other step, no
   server to restart, nothing to upload by hand.
 - **A failing test stops the deploy.** Run `npm ci && npm test` before every push (Node 22).
-- After pushing, check the commit's "Workers Builds: renaissance-rodeo-partners" check on GitHub, then
-  load the page. To undo a bad change: `git revert` it and push.
-- For bigger changes, work on a branch and open a pull request; GitHub Actions runs the tests on it.
-  Nothing but `main` is deployed.
+- **Try it on staging first.** Pushing to the `staging` branch deploys the same way to
+  https://partners-staging.renaissance.rodeo (same pages, hidden from search engines). When it looks
+  right, merge `staging` into `main` and push: that goes live. Merge `main` into `staging` before
+  starting new work so the two do not drift. No other branch is deployed.
+- After pushing, check the commit's "Workers Builds" check on GitHub (`renaissance-rodeo-partners` for
+  `main`, `renaissance-rodeo-partners-staging` for `staging`), then load the page. To undo a bad
+  change: `git revert` it and push.
 - You need no Cloudflare account or token. Never add one to this repository.
 
 ## Where things are
