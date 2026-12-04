@@ -20,7 +20,7 @@ The `?for=` keys are in `public/sponsors/sponsors.js` and `sponsors-es.js` (`tet
 a password there (2026-12-01: skipped for now; media will be public when it comes).
 
 The live event site, <https://renaissance.rodeo>, is a different Worker in a different repository
-(`SovereignTechnology/renaissance-rodeo`); nothing here can change it.
+(`RenaissanceRodeo/renaissance-rodeo`); nothing here can change it.
 
 ## How it is served
 
@@ -143,11 +143,11 @@ renaissance-rodeo-partners" check on GitHub; if a push has not shown up after ab
 look at that check, and at <https://www.cloudflarestatus.com> if it never appeared.
 
 The connection is made once in the dashboard (Cameron): *Workers & Pages → `renaissance-rodeo-partners`
-→ Settings → Builds → Connect*, granting the Cloudflare GitHub App this private repository.
+→ Settings → Builds → Connect*, granting the Cloudflare GitHub App this repository.
 
 | Field | Value |
 |---|---|
-| Git repository | `SovereignTechnology/renaissance-rodeo-partners` |
+| Git repository | `RenaissanceRodeo/renaissance-rodeo-partners` |
 | Branch | `main` |
 | Build command | `npm test` |
 | Deploy command | `npx wrangler deploy` |

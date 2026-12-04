@@ -81,4 +81,4 @@ breaks it, so a page that looks fine in a local file can break live. Therefore:
   copies from claw.
 
 The live event site, https://renaissance.rodeo, is a different repository
-(`SovereignTechnology/renaissance-rodeo`) with its own `AGENTS.md`.
+(`RenaissanceRodeo/renaissance-rodeo`) with its own `AGENTS.md`.
