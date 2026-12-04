@@ -5,6 +5,10 @@ pages for edition 2 (Sunday 31 January 2027). It is served by a Cloudflare Worke
 editing it is just editing files. README.md has the full story; this is what you need to change things
 safely.
 
+**This repository is the source.** The pages used to be written on Francis's server (claw) and imported here;
+since 2026-12-04 they are edited here, and the old claw repositories are archived. Change a page in `public/`,
+never in a copy somewhere else.
+
 ## Pushing to `main` puts it live
 
 - Every push to `main` is deployed by **Cloudflare Workers Builds**: Cloudflare runs `npm test`, and if
@@ -77,8 +81,9 @@ breaks it, so a page that looks fine in a local file can break live. Therefore:
 - The Content-Security-Policy in `public/_headers` (loosening it is a security decision).
 - `src/index.js`, `.github/`, `package.json`'s dependencies, and the tests' rules (fixing a test to match
   a deliberate content change is fine; weakening a rule is not).
-- `python3 -I scripts/pages.py import`: it overwrites `public/planb/` and `public/sponsors/` with the old
-  copies from claw.
+- `python3 -I scripts/pages.py import` and `fetch`: they are retired. `import` overwrites `public/planb/` and
+  `public/sponsors/` with the old copy from claw, which is no longer updated, and so would erase every edit made here.
+  (`print` is the one you need, after changing a page that has a PDF.)
 
 The live event site, https://renaissance.rodeo, is a different repository
 (`RenaissanceRodeo/renaissance-rodeo`) with its own `AGENTS.md`.
