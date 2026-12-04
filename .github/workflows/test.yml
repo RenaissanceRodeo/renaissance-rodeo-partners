@@ -1,6 +1,6 @@
-# Runs the test suite on every pull request and on pushes to main.
-# Deploys are NOT done here: they are made by hand with wrangler
-# (README, "Deploying"), so this workflow needs no secret at all.
+# Runs the test suite on every pull request and on pushes to main and staging.
+# Deploys are NOT done here: Cloudflare Workers Builds deploys on push to main
+# and staging (README, "Deploying"), so this workflow needs no secret at all.
 name: test
 
 on:
