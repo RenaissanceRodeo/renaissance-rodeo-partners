@@ -86,8 +86,15 @@
     var fallback = function () { var r = document.createRange(); r.selectNodeContents(document.getElementById('addr')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Selected, press copy'; };
     try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
   });
-  var talk = document.getElementById('talk'), contact = document.getElementById('contact');
+  var talk = document.getElementById('talk'), contact = document.getElementById('contact'), hero = document.querySelector('.hero');
   if (talk && contact && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (es) { talk.classList.toggle('away', es[0].isIntersecting); }, { threshold: 0.15 }).observe(contact);
+    // Hidden while the contact block is on screen, and on phones also while the top of the page is, so it never covers the headline
+    var on = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { on[e.target === contact ? 'contact' : 'hero'] = e.isIntersecting; });
+      talk.classList.toggle('away', !!(on.contact || on.hero));
+    }, { threshold: 0.15 });
+    io.observe(contact);
+    if (hero && window.matchMedia && matchMedia('(max-width: 640px)').matches) io.observe(hero);
   }
 })();
