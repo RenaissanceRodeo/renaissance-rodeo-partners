@@ -11,6 +11,8 @@ html = open(os.path.join(D, 'index.html'), encoding='utf-8').read()
 js = open(os.path.join(D, 'sponsors.js'), encoding='utf-8').read()
 
 HTML = [
+ ('>Swipe for more →<',
+  '>Листайте дальше →<'),
  ('<meta name="description" content="Sponsorship packages for Renaissance Rodeo edition 2. Sunday 31 January 2027, Lago de Ilopango.">',
   '<meta name="description" content="Спонсорские пакеты второго выпуска Renaissance Rodeo. Воскресенье, 31 января 2027, озеро Илопанго.">'),
  ('<meta property="og:title" content="Sponsor the Renaissance Rodeo">',

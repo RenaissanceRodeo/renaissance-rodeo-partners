@@ -207,6 +207,27 @@ a.copy-btn { text-decoration: none; display: inline-block; }
 .print-only { display: none; }
 
 /* Print and PDF: desktop layout on tall pages, posters in place of video */
+/* Phones: the three package lists become swipe rows (like the photos on the event site), so the menu is about 3 screens, not 9 */
+.swipe { display: none; }
+@media screen and (max-width: 640px) {
+  .level { margin-top: 30px; gap: 12px; }
+  .level-head h3 { font-size: 1.3rem; }
+  .presenting > img { aspect-ratio: 2 / 1; }
+  .presenting .body { padding: 18px; gap: 10px; }
+  .presenting .gets { gap: 4px; font-size: .93rem; }
+  .tiers, .moments { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -20px; padding: 14px 20px 4px; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tiers::-webkit-scrollbar, .moments::-webkit-scrollbar { display: none; }
+  .tier { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; gap: 6px; }
+  .tier > p { font-size: .9rem; }
+  .moment { flex: 0 0 72%; scroll-snap-align: start; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
+  .moment img { width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 2px 2px 0 0; }
+  .moment > div:not(.price) { padding: 10px 12px 0; }
+  .moment .price { grid-column: auto; text-align: left; padding: 6px 12px 12px; margin-top: auto; }
+  .moment .price span { display: inline; margin-left: 8px; }
+  .stats.lean .stat:nth-child(n+3) { display: none; } /* "2 crowds" and "1 brand per moment" repeat the next lines */
+  .logos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .swipe { display: block; margin-top: -4px; color: var(--muted); font-family: var(--label); font-weight: 600; font-size: .9rem; letter-spacing: .04em; }
+}
 @media print {
   @page { size: 1280px 1810px; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -269,7 +290,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <p class="eyebrow">Edition 2 · In partnership with Plan ₿ Forum</p>
         <h2>This time, the whole forum comes.</h2>
       </div>
-      <div class="stats">
+      <div class="stats lean">
         <div class="stat"><span class="num">3,500</span><span class="what">people expected</span><span class="note">on Sunday 31 January</span></div>
         <div class="stat"><span class="num">2,500</span><span class="what">Plan ₿ Forum attendees</span><span class="note">invited by the forum</span></div>
         <div class="stat"><span class="num">2</span><span class="what">crowds</span><span class="note">international Bitcoiners and Salvadoran families</span></div>
@@ -341,6 +362,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <article class="tier" id="pkg-payments"><h3>Official bitcoin payments</h3><div class="price"><b>$10,000</b></div><p>Every bar, grill and stall takes bitcoin through your app.</p></article>
           <article class="tier" id="pkg-drinks"><h3>Official soft drinks and water</h3><div class="price"><b>$8,000</b><span>+ product</span></div><p>The only soft drinks and water, for families in the afternoon sun.</p></article>
         </div>
+        <p class="swipe" aria-hidden="true">Swipe for more →</p>
       </div>
 
       <div class="level">
@@ -356,6 +378,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <li class="moment" id="pkg-heli"><img src="img/helicopter.jpg" alt="A helicopter on the grass at the venue" loading="lazy"><div><h4>The Helicopter</h4><p>Flights over the lake, a VIP upgrade</p></div><div class="price"><b>In kind</b><span>returning partner first</span></div></li>
           <li class="moment taken" id="pkg-bull"><img src="img/bull-h.jpg" alt="A rider on a bucking bull leaving the chute" loading="lazy"><div><h4>The Bull Ride</h4><p>The main event</p></div><div class="price"><b>Reserved</b></div></li>
         </ul>
+        <p class="swipe" aria-hidden="true">Swipe for more →</p>
       </div>
 
       <div class="level">
@@ -365,6 +388,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <article class="tier" id="pkg-local"><h3>Local partner</h3><div class="price"><b>$1,000</b><span>15 places · 2 VIP</span></div><p>For Salvadoran businesses from the lake towns and the cattle trade.</p></article>
           <article class="tier" id="pkg-kind"><h3>In-kind partner</h3><div class="price"><b>Your product</b><span>VIP passes by value</span></div><p>Food, drinks, transport, livestock, sound, light or security, credited as official supplier.</p></article>
         </div>
+        <p class="swipe" aria-hidden="true">Swipe for more →</p>
         <p class="note-every"><b>Every partner gets</b> photos and clips from the day, a results report in February, and first call for edition 3.</p>
       </div>
     </div>

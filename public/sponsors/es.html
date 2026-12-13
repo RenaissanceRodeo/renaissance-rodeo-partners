@@ -207,6 +207,27 @@ a.copy-btn { text-decoration: none; display: inline-block; }
 .print-only { display: none; }
 
 /* Print and PDF: desktop layout on tall pages, posters in place of video */
+/* Phones: the three package lists become swipe rows (like the photos on the event site), so the menu is about 3 screens, not 9 */
+.swipe { display: none; }
+@media screen and (max-width: 640px) {
+  .level { margin-top: 30px; gap: 12px; }
+  .level-head h3 { font-size: 1.3rem; }
+  .presenting > img { aspect-ratio: 2 / 1; }
+  .presenting .body { padding: 18px; gap: 10px; }
+  .presenting .gets { gap: 4px; font-size: .93rem; }
+  .tiers, .moments { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -20px; padding: 14px 20px 4px; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tiers::-webkit-scrollbar, .moments::-webkit-scrollbar { display: none; }
+  .tier { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; gap: 6px; }
+  .tier > p { font-size: .9rem; }
+  .moment { flex: 0 0 72%; scroll-snap-align: start; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
+  .moment img { width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 2px 2px 0 0; }
+  .moment > div:not(.price) { padding: 10px 12px 0; }
+  .moment .price { grid-column: auto; text-align: left; padding: 6px 12px 12px; margin-top: auto; }
+  .moment .price span { display: inline; margin-left: 8px; }
+  .stats.lean .stat:nth-child(n+3) { display: none; } /* "2 crowds" and "1 brand per moment" repeat the next lines */
+  .logos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .swipe { display: block; margin-top: -4px; color: var(--muted); font-family: var(--label); font-weight: 600; font-size: .9rem; letter-spacing: .04em; }
+}
 @media print {
   @page { size: 1280px 1810px; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -269,7 +290,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <p class="eyebrow">Segunda edición · En alianza con Plan ₿ Forum</p>
         <h2>Esta vez, viene todo el foro.</h2>
       </div>
-      <div class="stats">
+      <div class="stats lean">
         <div class="stat"><span class="num">3,500</span><span class="what">personas esperadas</span><span class="note">el domingo 31 de enero</span></div>
         <div class="stat"><span class="num">2,500</span><span class="what">asistentes del Plan ₿ Forum</span><span class="note">invitados por el foro</span></div>
         <div class="stat"><span class="num">2</span><span class="what">públicos</span><span class="note">bitcoiners internacionales y familias salvadoreñas</span></div>
@@ -341,6 +362,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <article class="tier" id="pkg-payments"><h3>Pagos oficiales en bitcoin</h3><div class="price"><b>$10,000</b></div><p>Cada bar, parrilla y puesto cobra en bitcoin con su app.</p></article>
           <article class="tier" id="pkg-drinks"><h3>Refrescos y agua oficiales</h3><div class="price"><b>$8,000</b><span>+ producto</span></div><p>Los únicos refrescos y agua, para las familias bajo el sol de la tarde.</p></article>
         </div>
+        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
       </div>
 
       <div class="level">
@@ -356,6 +378,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <li class="moment" id="pkg-heli"><img src="img/helicopter.jpg" alt="Un helicóptero en la grama del lugar" loading="lazy"><div><h4>El Helicóptero</h4><p>Vuelos sobre el lago, como mejora VIP</p></div><div class="price"><b>En especie</b><span>prioridad al patrocinador anterior</span></div></li>
           <li class="moment taken" id="pkg-bull"><img src="img/bull-h.jpg" alt="Un jinete sobre un toro saliendo del cajón" loading="lazy"><div><h4>La Monta de Toros</h4><p>El evento principal</p></div><div class="price"><b>Reservado</b></div></li>
         </ul>
+        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
       </div>
 
       <div class="level">
@@ -365,6 +388,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
           <article class="tier" id="pkg-local"><h3>Aliado local</h3><div class="price"><b>$1,000</b><span>15 cupos · 2 VIP</span></div><p>Para negocios salvadoreños de los pueblos del lago y del mundo ganadero.</p></article>
           <article class="tier" id="pkg-kind"><h3>Aliado en especie</h3><div class="price"><b>Su producto</b><span>Pases VIP según el valor</span></div><p>Comida, bebidas, transporte, ganado, sonido, luces o seguridad, con reconocimiento como proveedor oficial.</p></article>
         </div>
+        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
         <p class="note-every"><b>Todo patrocinador recibe</b> fotos y videos del día, un informe de resultados en febrero y prioridad para la tercera edición.</p>
       </div>
     </div>

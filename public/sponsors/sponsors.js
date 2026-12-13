@@ -74,7 +74,12 @@
     }
     document.getElementById('for-link').href = '#pkg-' + p.pick;
     var card = document.getElementById('pkg-' + p.pick);
-    if (card) card.classList.add('picked');
+    if (card) {
+      card.classList.add('picked');
+      // the suggestion goes first in its row, so on a phone it is the first card you see
+      var row = card.parentNode;
+      if (row && /\b(tiers|moments)\b/.test(row.className)) row.insertBefore(card, row.firstElementChild);
+    }
     document.title = 'Sponsor the Rodeo · ' + p.name;
   }
   var v = document.getElementById('reel');
