@@ -31,12 +31,14 @@ never in a copy somewhere else.
 | `public/planb/index.html` + `planb.js` | Partnership proposal for Plan ₿ | `/planb/` |
 | `public/sponsors/index.html` + `sponsors.js` | Sponsorship menu, English | `/sponsors/` |
 | `public/sponsors/es.html` + `sponsors-es.js` | Sponsorship menu, Spanish | `/sponsors/es` |
+| `public/sponsors/ru.html` + `sponsors-ru.js` | Sponsorship menu, Russian (for Fulgur). **Generated**: after any change to the English page run `python3 scripts/make-ru.py`, then `scripts/pages.py print sponsors` | `/sponsors/ru` |
 | `public/*/img/` | each page's pictures and videos | |
 | `public/fonts/` | Alfa Slab One 400; Barlow 400, 400 italic, 500, 600; Barlow Condensed 500, 600, 700 | `/fonts/fonts.css` |
 | `public/_headers` | security headers and the Content-Security-Policy | |
 | `public/_redirects` | `/` redirects to https://renaissance.rodeo/ | |
 | `src/index.js` | answers video byte ranges (Safari needs them); nothing else | |
 | `scripts/pages.py` | redraws print QR codes and reprints the PDFs | |
+| `scripts/make-ru.py` | makes the Russian sponsor menu from the English one; stops if an English string it translates has changed | |
 | `test/` | `site.test.mjs` (the rules below), `range.test.mjs` (src/index.js) | |
 
 Cloudflare serves `folder/index.html` at `/folder/` and `folder/other.html` at `/folder/other`. A new

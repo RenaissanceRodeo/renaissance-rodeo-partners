@@ -119,6 +119,15 @@ latin subset, woff2 only. The latin subset covers every character on the pages e
 which none of these fonts has on Google either, so the browser draws those two from a system font
 just as before. The import script refuses a page whose font request differs from this set.
 
+The Russian sponsor menu (`/sponsors/ru`) loads `/fonts/fonts-ru.css` instead, because Alfa Slab One and Barlow
+have no Cyrillic. It uses the families the original Russian page used, fontsource 5.3.1, latin + cyrillic subsets:
+
+| Font | Weights | Licence |
+|---|---|---|
+| Roboto Slab | 700, 800 | OFL 1.1, `public/fonts/LICENSE-roboto-slab.txt` |
+| Fira Sans | 400, 400 italic, 500, 600 | OFL 1.1, `public/fonts/LICENSE-fira-sans.txt` |
+| Fira Sans Condensed | 500, 600, 700 | OFL 1.1, `public/fonts/LICENSE-fira-sans-condensed.txt` |
+
 ## Headers
 
 `public/_headers` sends HSTS, `nosniff`, `X-Frame-Options: DENY`, a referrer policy and this CSP:
