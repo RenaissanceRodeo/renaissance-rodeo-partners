@@ -97,6 +97,11 @@ section + section { border-top: 1px solid var(--line); }
 .aud div { padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--lake); border-radius: 3px; display: grid; gap: 4px; }
 .aud p { color: var(--muted); }
 .lore { margin-top: 22px; max-width: 60ch; font-size: 1.1rem; line-height: 1.5; padding-left: 16px; border-left: 3px solid var(--gold, #B08A2E); }
+.guest { margin: 22px 0 0; max-width: 64ch; display: flex; gap: 14px; align-items: flex-start; }
+.guest img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--gold, #B08A2E); }
+.guest p { font-size: 1.05rem; line-height: 1.5; }
+.guest cite { display: block; margin-top: 4px; font-style: normal; font-family: var(--label); font-weight: 600; color: var(--muted); font-size: .95rem; }
+@media (max-width: 560px) { section blockquote p { font-family: var(--body); font-weight: 600; font-size: 1.02rem; line-height: 1.45; } .guest { gap: 11px; } .guest img { width: 40px; height: 40px; } .guest p { font-size: .98rem; } }
 
 /* Levels */
 .level { margin-top: 44px; display: grid; gap: 16px; }
@@ -275,6 +280,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <div><h3>Сальвадорские семьи и скотоводы</h3><p>Жители озёрных городков и люди из животноводства. Родео — их традиция.</p></div>
       </div>
       <p class="lore">Сальвадор переживает своё возрождение, а родео — это то, как страна всегда празднует. 31 января обе аудитории отмечают его вместе, и ваше имя — на этом вечере.</p>
+      <figure class="guest"><img src="img/voices/jethro.jpg" alt="" width="52" height="52"><figcaption><p>«На родео была невероятная смесь международных биткоинеров и сальвадорцев, благодаря которым возможен этот Месяц свободы в Стране биткоина.»</p><cite>Jethro Toro, гость первого выпуска (перевод)</cite></figcaption></figure>
     </div>
   </section>
 
@@ -385,7 +391,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <div class="tile"><span class="word">Casa Fuego</span></div>
         <div class="tile"><span class="word">Los Holandes</span></div>
       </div>
-      <blockquote><p>«Уже ждём следующего!»</p><cite>Club Cocal, главный спонсор</cite></blockquote>
+      <blockquote><p>«Было потрясающе видеть, как люди со всего мира собираются вместе, чтобы увидеть другую сторону Сальвадора и отпраздновать традиции, которые делают эту страну уникальной.»</p><cite>Club Cocal, главный спонсор (перевод)</cite></blockquote>
     </div>
   </section>
 

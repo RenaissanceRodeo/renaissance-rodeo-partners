@@ -97,6 +97,11 @@ section + section { border-top: 1px solid var(--line); }
 .aud div { padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--lake); border-radius: 3px; display: grid; gap: 4px; }
 .aud p { color: var(--muted); }
 .lore { margin-top: 22px; max-width: 60ch; font-size: 1.1rem; line-height: 1.5; padding-left: 16px; border-left: 3px solid var(--gold, #B08A2E); }
+.guest { margin: 22px 0 0; max-width: 64ch; display: flex; gap: 14px; align-items: flex-start; }
+.guest img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--gold, #B08A2E); }
+.guest p { font-size: 1.05rem; line-height: 1.5; }
+.guest cite { display: block; margin-top: 4px; font-style: normal; font-family: var(--label); font-weight: 600; color: var(--muted); font-size: .95rem; }
+@media (max-width: 560px) { section blockquote p { font-family: var(--body); font-weight: 600; font-size: 1.02rem; line-height: 1.45; } .guest { gap: 11px; } .guest img { width: 40px; height: 40px; } .guest p { font-size: .98rem; } }
 
 /* Levels */
 .level { margin-top: 44px; display: grid; gap: 16px; }
@@ -275,6 +280,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <div><h3>Salvadoran families and ranchers</h3><p>Locals from the lake towns and the cattle trade. The rodeo is their tradition.</p></div>
       </div>
       <p class="lore">El Salvador is having its renaissance, and the rodeo is how the country has always celebrated. On 31 January both crowds celebrate it together, with your name on the night.</p>
+      <figure class="guest"><img src="img/voices/jethro.jpg" alt="" width="52" height="52"><figcaption><p>“The rodeo had an incredible mix of international Bitcoiners and the Salvadorans making this Freedom Month in Bitcoin Country possible.”</p><cite>Jethro Toro, a guest at edition 1</cite></figcaption></figure>
     </div>
   </section>
 
@@ -385,7 +391,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <div class="tile"><span class="word">Casa Fuego</span></div>
         <div class="tile"><span class="word">Los Holandes</span></div>
       </div>
-      <blockquote><p>“We're already looking forward to the next one!”</p><cite>Club Cocal, main sponsor</cite></blockquote>
+      <blockquote><p>“It was amazing to see people from all over the world come together to experience a different side of El Salvador and celebrate the traditions that make this country so unique.”</p><cite>Club Cocal, main sponsor</cite></blockquote>
     </div>
   </section>
 
