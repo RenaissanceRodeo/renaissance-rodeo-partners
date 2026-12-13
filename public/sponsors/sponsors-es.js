@@ -50,6 +50,13 @@
     ditobanx:   { name: 'DitoBanx', pick: 'payments', why: 'Una fintech bitcoin salvadoreña con la primera tarjeta Mastercard cripto del país. Sean el socio oficial de pagos en bitcoin, frente a las familias locales y los inversionistas de Plan ₿ Forum.' },
     athena:     { name: 'Athena Bitcoin', pick: 'supporting', why: 'Pongan un cajero Athena en la arena, efectivo a bitcoin donde pagan 3,500 personas, y su nombre en el banner de aliados y en el escenario.' },
     bitkit:     { name: 'Bitkit', pick: 'supporting', why: 'Bitkit se lanzó en Plan ₿ Forum. Tráiganlo al domingo siguiente: su nombre en el banner de aliados y un momento para descargarlo en la entrada.' },
+    authenticdoc: { name: 'AuthenticDoc', pick: 'supporting', logo: 'authenticdoc-white.png', why: 'Nacido en El Salvador. Hecho para el mundo. Igual que este rodeo. Pongan a AuthenticDoc en el banner de patrocinadores, el sitio y la tarima, frente a familias salvadoreñas y el público de Plan ₿ Forum. Y una idea para hacer juntos: el campeón de la noche recibe un certificado firmado con AuthenticDoc, y cualquiera puede comprobarlo.' },
+    fedi:       { name: 'Fedi', pick: 'supporting', why: 'Fedi está hecha para comunidades: personas que ya confían entre sí y cuidan juntas su bitcoin. Vengan a conocer una que lo hace con ganado. Familias ganaderas salvadoreñas y el público de Plan ₿ Forum, 3,500 personas esperadas en una misma arena. Pongan a Fedi en el banner de aliados, el sitio y el escenario.' },
+    relai:      { name: 'Relai', pick: 'supporting', why: 'Ustedes vieron la primera. La próxima está planeada cuatro veces más grande, con el público de Plan ₿ Forum en las gradas. Ustedes ayudan a los europeos a ahorrar en bitcoin: vengan a conocer a quienes ahorran en ganado. Pongan a Relai en el banner de aliados, el sitio y el escenario, o quédense con un momento mientras estén libres.' },
+    synonym:    { name: 'Synonym', pick: 'supporting', why: 'Ustedes construyen la Economía Atómica: personas que tratan directamente entre sí, sin grandes bancos ni grandes tecnológicas en medio. Vengan a ver una con toros. Ganaderos y productores salvadoreños venden directo al público y cobran en bitcoin, el día después de Plan ₿ Forum. Pongan a Synonym en el banner de aliados, el sitio y el escenario.' },
+    sazmining:  { name: 'Sazmining', pick: 'supporting', title: 'Gracias, Sazmining.', why: 'Ustedes apoyaron el primer rodeo. Los aliados de la primera edición escogen antes que nadie, hasta el 12 de diciembre: sigan como Aliado, o quédense con uno de los momentos mientras estén libres. Esta vez el público de Plan ₿ Forum también está en las gradas.' },
+    braiins:    { name: 'Braiins', pick: 'battle', why: 'Un jalón de cuerda es prueba de trabajo. Pongan su nombre en el momento más ruidoso de la primera edición: «La Batalla de la Noche, prueba de trabajo por Braiins». El equipo ganador se lleva Braiins Mini Miners, y ustedes los muestran en el rincón Bitcoin al público de Plan ₿ Forum y a las familias salvadoreñas.' },
+    amityage:   { name: 'AmityAge', pick: 'supporting', why: 'Ustedes quieren enseñar Bitcoin a 100 millones de personas para 2030. Vengan a enseñar en un rodeo. Como Aliado, llevan el rincón Bitcoin con sus educadores: «Tu primer pago en bitcoin, con AmityAge», donde las familias salvadoreñas reciben ayuda con su billetera y pagan algo de verdad, junto al público de Plan ₿ Forum.' },
     uglycash:   { name: 'Ugly Cash', pick: 'supporting', why: 'Sus clientes son las familias salvadoreñas en las gradas. Estén con ellas en el banner de aliados, el sitio y el escenario.' },
   };
   var lang = document.getElementById('lang');
@@ -61,6 +68,10 @@
     document.getElementById('for-title').textContent = p.title || ('Preparado para ' + p.name);
     document.getElementById('for-eyebrow').textContent = p.title ? 'Renovación · Segunda edición' : 'Una propuesta para ' + p.name;
     document.getElementById('for-why').textContent = p.why;
+    if (p.logo) {
+      var im = new Image(); im.src = 'img/logos/' + p.logo; im.alt = p.name;
+      var box = document.getElementById('for-logo'); box.appendChild(im); box.hidden = false;
+    }
     document.getElementById('for-link').href = '#pkg-' + p.pick;
     var card = document.getElementById('pkg-' + p.pick);
     if (card) card.classList.add('picked');

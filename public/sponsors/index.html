@@ -76,6 +76,9 @@ section + section { border-top: 1px solid var(--line); }
 .for .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 28px; align-items: center; }
 .for h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
 .for p.why { color: var(--muted); margin-top: 6px; max-width: 46rem; }
+.for-logo { display: inline-block; background: #0E1729; padding: 16px 20px; border-radius: 6px; margin-bottom: 14px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.for-logo[hidden] { display: none; }
+.for-logo img { display: block; width: 240px; height: auto; }
 .btn { display: inline-block; background: var(--red); color: #FFFFFF; font-family: var(--label); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 12px 18px; border-radius: 3px; white-space: nowrap; }
 @media screen and (max-width: 640px) { .for .wrap { grid-template-columns: minmax(0, 1fr); } .btn { justify-self: start; } }
 
@@ -238,6 +241,7 @@ a.copy-btn { text-decoration: none; display: inline-block; }
   <section class="for" id="for" hidden aria-label="Prepared for you">
     <div class="wrap">
       <div>
+        <div class="for-logo" id="for-logo" hidden></div>
         <p class="eyebrow" id="for-eyebrow">Prepared for</p>
         <h2 id="for-title"></h2>
         <p class="why" id="for-why"></p>

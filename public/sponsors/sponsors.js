@@ -50,6 +50,13 @@
     ditobanx:   { name: 'DitoBanx', pick: 'payments', why: 'A Salvadoran bitcoin fintech with the first crypto Mastercard in the country. Be the official bitcoin payments partner, in front of local families and the investors from Plan ₿ Forum.' },
     athena:     { name: 'Athena Bitcoin', pick: 'supporting', why: 'Put an Athena ATM at the arena, cash in and bitcoin out where 3,500 people pay, and your name on the partner banner and stage.' },
     bitkit:     { name: 'Bitkit', pick: 'supporting', why: 'Bitkit launched at Plan ₿ Forum. Bring it to the Sunday after: your name on the partner banner, and a download-at-the-gate moment for the international crowd.' },
+    authenticdoc: { name: 'AuthenticDoc', pick: 'supporting', logo: 'authenticdoc-white.png', why: 'Born in El Salvador, made for the world. So is this rodeo. Put AuthenticDoc on the partner banner, the site and the stage, in front of Salvadoran families and the Plan ₿ Forum crowd. And one idea to do together: the champion of the night gets a certificate signed with AuthenticDoc, and anyone can check it for themselves.' },
+    fedi:       { name: 'Fedi', pick: 'supporting', why: 'Fedi is built for communities: people who already trust each other, looking after their bitcoin together. Come and meet one that does it with cattle. Salvadoran ranching families and the Plan ₿ Forum crowd, 3,500 people expected in one arena. Put Fedi on the partner banner, the site and the stage.' },
+    relai:      { name: 'Relai', pick: 'supporting', why: 'You saw the first one. The next is planned four times bigger, with the Plan ₿ Forum crowd in the stands. You help Europeans save in bitcoin: come and meet people who save in cattle. Put Relai on the partner banner, the site and the stage, or take a named moment while they are open.' },
+    synonym:    { name: 'Synonym', pick: 'supporting', why: 'You are building the Atomic Economy: people dealing directly with each other, without big banks or big tech in the middle. Come and see one with bulls in it. Salvadoran ranchers and producers sell straight to the crowd, paid in bitcoin, the day after Plan ₿ Forum. Put Synonym on the partner banner, the site and the stage.' },
+    sazmining:  { name: 'Sazmining', pick: 'supporting', title: 'Thank you, Sazmining.', why: 'You backed the first rodeo. Edition 1 partners choose before anyone else, until 12 December: stay on as a Supporting partner, or take one of the named moments while they are open. This time the Plan ₿ Forum crowd is in the stands too.' },
+    braiins:    { name: 'Braiins', pick: 'battle', why: 'A tug-of-war is proof of work. Put your name on the loudest moment of edition 1: "The Battle of the Night, proof of work by Braiins". The winning team goes home with Braiins Mini Miners, and you show them at the Bitcoin corner to the Plan ₿ Forum crowd and Salvadoran families.' },
+    amityage:   { name: 'AmityAge', pick: 'supporting', why: 'You want to teach 100 million people about Bitcoin by 2030. Come and teach a rodeo. As a Supporting partner, you run the Bitcoin corner with your educators: "Your first bitcoin payment, with AmityAge", where Salvadoran families get help with a wallet and pay for something real, with the Plan ₿ Forum crowd around them.' },
     uglycash:   { name: 'Ugly Cash', pick: 'supporting', why: 'Your customers are the Salvadoran families in the stands. Be with them on the partner banner, the site and the stage.' },
   };
   var lang = document.getElementById('lang');
@@ -61,6 +68,10 @@
     document.getElementById('for-title').textContent = p.title || ('Prepared for ' + p.name);
     document.getElementById('for-eyebrow').textContent = p.title ? 'Edition 2 renewal' : 'A proposal for ' + p.name;
     document.getElementById('for-why').textContent = p.why;
+    if (p.logo) {
+      var im = new Image(); im.src = 'img/logos/' + p.logo; im.alt = p.name;
+      var box = document.getElementById('for-logo'); box.appendChild(im); box.hidden = false;
+    }
     document.getElementById('for-link').href = '#pkg-' + p.pick;
     var card = document.getElementById('pkg-' + p.pick);
     if (card) card.classList.add('picked');
