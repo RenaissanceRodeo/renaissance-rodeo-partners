@@ -117,6 +117,8 @@ HTML = [
   '>Сальвадорские семьи и скотоводы<'),
  ('>Locals from the lake towns and the cattle trade. The rodeo is their tradition.<',
   '>Жители озёрных городков и люди из животноводства. Родео — их традиция.<'),
+ ('>El Salvador is having its renaissance, and the rodeo is how the country has always celebrated. On 31 January both crowds celebrate it together, with your name on the night.<',
+  '>Сальвадор переживает своё возрождение, а родео — это то, как страна всегда празднует. 31 января обе аудитории отмечают его вместе, и ваше имя — на этом вечере.<'),
  ('>The menu<',
   '>Пакеты<'),
  ('>One name per moment.<',
