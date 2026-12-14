@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Спонсорские пакеты второго выпуска Renaissance Rodeo. Воскресенье, 31 января 2027, озеро Илопанго.">
+<meta name="description" content="Спонсорские пакеты второго выпуска Renaissance Rodeo. Воскресенье, 31 января 2027, Апуло, озеро Илопанго.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Спонсорство Renaissance Rodeo">
-<meta property="og:description" content="Ваше имя на вечере, который снимают все. Воскресенье, 31 января 2027, озеро Илопанго.">
+<meta property="og:description" content="Ваше имя на вечере, который снимают все. Воскресенье, 31 января 2027, Апуло, озеро Илопанго.">
 <meta property="og:image" content="https://partners.renaissance.rodeo/sponsors/img/aerial.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://partners.renaissance.rodeo/sponsors/">
@@ -147,6 +147,18 @@ blockquote { margin: 22px 0 0; padding: 18px 22px; background: var(--surface); b
 blockquote p { font-family: var(--display); font-size: 1.2rem; }
 blockquote cite { font-style: normal; font-family: var(--label); font-weight: 600; color: var(--muted); }
 
+/* The day at Apulo: four places, each pointing at its packages */
+.zones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.zone { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 3px; padding: 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.zone p { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+.zone .pk { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); color: var(--ink); font-family: var(--label); font-weight: 600; font-size: 0.95rem; line-height: 1.5; }
+.zone .pk span { display: block; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; }
+.zone .pk a { color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; }
+.zone .pk a:focus-visible { outline: 3px solid var(--lake); outline-offset: 2px; }
+.sub-h { margin: 44px 0 16px; font-size: 1.35rem; }
+.hero .btn { justify-self: start; }
+@media screen and (max-width: 900px) { .zones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* Close */
 .close { background: var(--ink); color: var(--paper); }
 .close .eyebrow { color: var(--paper); opacity: 0.8; }
@@ -215,8 +227,10 @@ a.copy-btn { text-decoration: none; display: inline-block; }
   .presenting > img { aspect-ratio: 2 / 1; }
   .presenting .body { padding: 18px; gap: 10px; }
   .presenting .gets { gap: 4px; font-size: .93rem; }
-  .tiers, .moments { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -20px; padding: 14px 20px 4px; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .tiers::-webkit-scrollbar, .moments::-webkit-scrollbar { display: none; }
+  .tiers, .moments, .zones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -20px; padding: 14px 20px 4px; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tiers::-webkit-scrollbar, .moments::-webkit-scrollbar, .zones::-webkit-scrollbar { display: none; }
+  .zone { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; }
+  .sub-h { margin-top: 32px; }
   .tier { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; gap: 6px; }
   .tier > p { font-size: .9rem; }
   .moment { flex: 0 0 72%; scroll-snap-align: start; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
@@ -224,7 +238,6 @@ a.copy-btn { text-decoration: none; display: inline-block; }
   .moment > div:not(.price) { padding: 10px 12px 0; }
   .moment .price { grid-column: auto; text-align: left; padding: 6px 12px 12px; margin-top: auto; }
   .moment .price span { display: inline; margin-left: 8px; }
-  .stats.lean .stat:nth-child(n+3) { display: none; } /* "2 crowds" and "1 brand per moment" repeat the next lines */
   .logos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
   .swipe { display: block; margin-top: -4px; color: var(--muted); font-family: var(--label); font-weight: 600; font-size: .9rem; letter-spacing: .04em; }
 }
@@ -233,11 +246,11 @@ a.copy-btn { text-decoration: none; display: inline-block; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html { scroll-behavior: auto; }
   body { background: var(--paper); }
-  video, .talk, .btns, .for .btn, .lang { display: none !important; }
+  video, .talk, .btns, .for .btn, .hero .btn, .lang { display: none !important; }
   .print-only { display: block !important; }
   .reel img.print-only { width: 100%; height: 100%; object-fit: cover; }
   .film img.print-only { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 3px; }
-  .level, section, .foot, .presenting, .moment, .tier, .deal, .vip, .stats, .film { break-inside: avoid; }
+  .level, section, .foot, .presenting, .moment, .tier, .deal, .vip, .stats, .film, .zone, .logos { break-inside: avoid; }
   .hero { min-height: 1810px; display: flex; align-items: center; break-after: page; }
   .hero .wrap { width: 100%; }
   .reel { max-width: 520px; }
@@ -262,8 +275,9 @@ a.copy-btn { text-decoration: none; display: inline-block; }
       <p class="eyebrow">Спонсорство · Второй выпуск · Вместе с Plan ₿ Forum</p>
       <img class="rodeo" src="img/rodeo-logo.png" alt="Renaissance Rodeo">
       <h1>Ваше имя на вечере, который снимают все.</h1>
-      <p class="sub">3 500 человек на сальвадорском родео у озера Илопанго, в воскресенье после Plan ₿ Forum. Международные биткоинеры с форума и местные семьи на одних трибунах, с 14:00 до ночи.</p>
-      <div class="date"><span>Воскресенье, 31 января 2027</span><span>Озеро Илопанго</span><span>Вместе с Plan ₿ Forum</span></div>
+      <p class="sub">3 500 человек на сальвадорском родео в парке Апуло на озере Илопанго, в воскресенье после Plan ₿ Forum. Международные биткоинеры с форума и местные семьи на одних трибунах, с 14:00 до ночи.</p>
+      <div class="date"><span>Воскресенье, 31 января 2027</span><span>Апуло, озеро Илопанго</span><span>Вместе с Plan ₿ Forum</span></div>
+      <a class="btn" href="#menu">Смотреть пакеты</a>
     </div>
     <div class="reel">
       <video id="reel" src="img/hero-sponsor.mp4" poster="img/hero-sponsor-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Первый выпуск: бык вылетает из загона, огненный круг, VIP-гриль, женский поединок и полные трибуны ночью"></video><img class="print-only" src="img/hero-sponsor-poster.jpg" alt="">
@@ -290,11 +304,11 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <p class="eyebrow">Второй выпуск · В партнёрстве с Plan ₿ Forum</p>
         <h2>В этот раз приезжает весь форум.</h2>
       </div>
-      <div class="stats lean">
+      <div class="stats">
         <div class="stat"><span class="num">3 500</span><span class="what">гостей ожидается</span><span class="note">в воскресенье, 31 января</span></div>
         <div class="stat"><span class="num">2 500</span><span class="what">участников Plan ₿ Forum</span><span class="note">приглашены форумом</span></div>
-        <div class="stat"><span class="num">2</span><span class="what">аудитории</span><span class="note">международные биткоинеры и сальвадорские семьи</span></div>
-        <div class="stat"><span class="num">1</span><span class="what">бренд на каждый момент</span><span class="note">никакой толкучки, каждое имя на виду</span></div>
+        <div class="stat"><span class="num">14:00</span><span class="what">открытие ворот</span><span class="note">и до ночи</span></div>
+        <div class="stat"><span class="num">30 мин</span><span class="what">от Сан-Сальвадора</span><span class="note">на берегу озера Илопанго</span></div>
       </div>
       <div class="aud">
         <div><h3>Международная биткоин-аудитория</h3><p>Основатели, инвесторы и разработчики с Plan ₿ Forum, у которых свободное воскресенье после двух дней докладов.</p></div>
@@ -322,6 +336,40 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <figcaption><b>Первый выпуск за 40 секунд.</b> Включите звук: толпа и кумбия.</figcaption>
       </figure>
       <figure class="guest"><img src="img/voices/jethro.jpg" alt="" width="52" height="52"><figcaption><p>«В итоге было битком. … Была потрясающая команда продакшена, одна из лучших в Центральной Америке.»</p><cite>Jethro Toro, гость первого выпуска (перевод)</cite></figcaption></figure>
+      <h3 class="sub-h">Тринадцать партнёров поддержали первый выпуск.</h3>
+      <div class="logos">
+        <div class="tile"><img src="img/partners/clubcocal.png" alt="Club Cocal"></div>
+        <div class="tile"><img src="img/partners/bitcoin-historico.png" alt="Bitcoin Histórico"></div>
+        <div class="tile"><img src="img/partners/origen-ganadero.svg" alt="Origen Ganadero"></div>
+        <div class="tile"><img src="img/partners/sazmining.jpg" alt="Sazmining"></div>
+        <div class="tile"><img src="img/partners/bitcoinlife.png" alt="Bitcoin Life"></div>
+        <div class="tile"><img src="img/partners/bitdriver.png" alt="BitDriver"></div>
+        <div class="tile"><img src="img/partners/tbhs.png" alt="The Bitcoin Hardware Store"></div>
+        <div class="tile"><img src="img/partners/bitpoker.png" alt="BitPoker SV"></div>
+        <div class="tile"><img src="img/partners/beefbackbetter.png" alt="Beef Back Better"></div>
+        <div class="tile"><img src="img/partners/chainduel.jpg" alt="Chain Duel"></div>
+        <div class="tile"><span class="word">Los Compadres</span></div>
+        <div class="tile"><span class="word">Casa Fuego</span></div>
+        <div class="tile"><span class="word">Los Holandes</span></div>
+      </div>
+      <blockquote><p>«Было потрясающе видеть, как люди со всего мира собираются вместе, чтобы увидеть другую сторону Сальвадора и отпраздновать традиции, которые делают эту страну уникальной.»</p><cite>Club Cocal, главный спонсор (перевод)</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="day">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Второй выпуск · Parque Recreativo Apulo</p>
+        <h2>Один парк, четыре места, где вас увидят.</h2>
+        <p class="lede">Родео проходит на стадионе внутри Апуло — парка на берегу озера Илопанго. Что где происходит и какие пакеты к этому относятся.</p>
+      </div>
+      <div class="zones">
+        <article class="zone"><h3>Арена</h3><p>Родео на быках, Огненный круг, Поединок вечера, затем фейерверк и кумбия — перед полными трибунами.</p><p class="pk"><span>Пакеты</span><a href="#pkg-fire">Огненный круг</a> · <a href="#pkg-battle">Поединок</a> · <a href="#pkg-fireworks">Фейерверк</a></p></article>
+        <article class="zone"><h3>VIP</h3><p>Обед и прогулка на лодке по озеру до открытия ворот, затем трибуна в тени с лучшим видом, гриль и напитки весь день.</p><p class="pk"><span>Пакеты</span><a href="#pkg-vip">VIP-гриль и бары</a> · <a href="#pkg-boats">Лодки на закате</a> · <a href="#pkg-heli">Вертолёт</a></p></article>
+        <article class="zone"><h3>Рынок</h3><p>Bitcoin Farmers Market, пупусы и местная еда, стенды партнёров на галерее вокруг арены.</p><p class="pk"><span>Пакеты</span><a href="#pkg-payments">Биткоин-платежи</a> · <a href="#pkg-drinks">Напитки</a></p></article>
+        <article class="zone"><h3>Парк</h3><p>Покер, корнхол и конкурсы в парке Апуло у озера, и шаттлы с форума и обратно.</p><p class="pk"><span>Пакеты</span><a href="#pkg-shuttles">Шаттлы</a> · <a href="#pkg-vehicle">Автомобиль</a> · <a href="#pkg-beer">Пиво</a></p></article>
+      </div>
+      <p class="swipe" aria-hidden="true">Листайте дальше →</p>
     </div>
   </section>
 
@@ -392,31 +440,6 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <p class="swipe" aria-hidden="true">Листайте дальше →</p>
         <p class="note-every"><b>Каждый партнёр получает</b> фото и видео дня, отчёт о результатах в феврале и первое предложение на третий выпуск.</p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Партнёры первого выпуска</p>
-        <h2>Тринадцать партнёров поддержали первый выпуск.</h2>
-      </div>
-      <div class="logos">
-        <div class="tile"><img src="img/partners/clubcocal.png" alt="Club Cocal"></div>
-        <div class="tile"><img src="img/partners/bitcoin-historico.png" alt="Bitcoin Histórico"></div>
-        <div class="tile"><img src="img/partners/origen-ganadero.svg" alt="Origen Ganadero"></div>
-        <div class="tile"><img src="img/partners/sazmining.jpg" alt="Sazmining"></div>
-        <div class="tile"><img src="img/partners/bitcoinlife.png" alt="Bitcoin Life"></div>
-        <div class="tile"><img src="img/partners/bitdriver.png" alt="BitDriver"></div>
-        <div class="tile"><img src="img/partners/tbhs.png" alt="The Bitcoin Hardware Store"></div>
-        <div class="tile"><img src="img/partners/bitpoker.png" alt="BitPoker SV"></div>
-        <div class="tile"><img src="img/partners/beefbackbetter.png" alt="Beef Back Better"></div>
-        <div class="tile"><img src="img/partners/chainduel.jpg" alt="Chain Duel"></div>
-        <div class="tile"><span class="word">Los Compadres</span></div>
-        <div class="tile"><span class="word">Casa Fuego</span></div>
-        <div class="tile"><span class="word">Los Holandes</span></div>
-      </div>
-      <blockquote><p>«Было потрясающе видеть, как люди со всего мира собираются вместе, чтобы увидеть другую сторону Сальвадора и отпраздновать традиции, которые делают эту страну уникальной.»</p><cite>Club Cocal, главный спонсор (перевод)</cite></blockquote>
     </div>
   </section>
 
