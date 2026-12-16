@@ -74,6 +74,7 @@
     }
     document.getElementById('for-link').href = '#pkg-' + p.pick;
     var card = document.getElementById('pkg-' + p.pick);
+    if (p.pick === 'presenting') document.getElementById('your-brand').textContent = p.name;
     if (card) {
       card.classList.add('picked');
       // the suggestion goes first in its row, so on a phone it is the first card you see

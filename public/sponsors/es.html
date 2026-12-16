@@ -94,12 +94,19 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 .each { color: var(--muted); margin-top: 4px; }
 .price { font-family: var(--display); font-weight: 400; font-size: 1.3rem; line-height: 1.1; white-space: nowrap; }
 .extra { font-family: var(--label); font-weight: 600; font-size: .95rem; color: var(--muted); }
-.presenting { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--navy); color: #fff; scroll-margin-top: 24px; }
-.presenting > img { width: 100%; height: 100%; min-height: 280px; object-fit: cover; display: block; }
-.presenting .body { padding: clamp(20px, 3vw, 34px); align-self: center; }
+.presenting { margin-top: 16px; background: var(--navy); color: #fff; scroll-margin-top: 24px; }
+/* The photo with the event name and the sponsor's place under it */
+.shot { position: relative; }
+.shot > img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: 60% 62%; display: block; }
+.shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,33,57,.9), rgba(20,33,57,.62) 40%, rgba(20,33,57,0) 62%), linear-gradient(0deg, var(--navy), rgba(20,33,57,0) 22%); }
+.lockup { position: absolute; z-index: 1; left: 5%; top: 50%; transform: translateY(-50%); width: 36%; text-align: center; }
+.lockup img { width: 76%; height: auto; margin: 0 auto; display: block; filter: brightness(0) invert(1); }
+.lockup span { display: block; margin: 14px 0 10px; color: var(--gold); font-family: var(--label); font-weight: 600; font-size: 1.15rem; letter-spacing: .14em; text-transform: uppercase; }
+.lockup b { display: block; border: 2px dashed var(--gold); padding: 13px 10px; font-family: var(--display); font-weight: 400; font-size: 2.1rem; line-height: 1.05; overflow-wrap: anywhere; }
+.presenting .body { padding: clamp(20px, 3vw, 34px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 18px 40px; align-items: center; }
 .presenting h4 { font-size: 1.45rem; text-wrap: balance; }
 .presenting .price { margin-top: 8px; font-size: clamp(1.9rem, 4vw, 2.6rem); color: var(--gold); }
-.gets { margin-top: 16px; display: grid; gap: 6px; }
+.gets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; }
 .gets li { position: relative; padding-left: 20px; }
 .gets li::before { content: ""; position: absolute; left: 0; top: .55em; width: 7px; height: 7px; background: #C9A96A; }
 .tiers, .moments { margin-top: 16px; display: grid; gap: 12px; }
@@ -149,10 +156,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   .hero .wrap { padding-block: 100px 60px; }
   .hero .rodeo { height: auto; width: min(100%, 290px); margin-bottom: 24px; }
   .for .wrap { display: block; } .for .btn { margin-top: 16px; }
-  .first, .end, .presenting { grid-template-columns: minmax(0, 1fr); }
+  .first, .end, .presenting .body, .gets { grid-template-columns: minmax(0, 1fr); }
   .first { gap: 22px; }
   .film { margin-inline: -20px; }
-  .presenting > img { min-height: 0; aspect-ratio: 2 / 1; }
+  .lockup { position: static; transform: none; width: auto; padding: 28px 24px 16px; }
+  .lockup img { width: 190px; } .lockup span { margin: 10px 0 8px; font-size: 1rem; } .lockup b { font-size: 1.6rem; padding: 11px 8px; max-width: 290px; margin: 0 auto; }
+  .shot { display: flex; flex-direction: column-reverse; }
+  .shot > img { aspect-ratio: 3 / 2; object-position: 78% 60%; }
+  .shot::after { top: auto; height: calc((100vw - 40px) * 2 / 3 + 1px); background: linear-gradient(180deg, var(--navy), rgba(20,33,57,0) 30%, rgba(20,33,57,0) 80%, var(--navy)); }
   .logos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
   .tile { height: 62px; padding: 7px; } .tile .word { font-size: .64rem; }
   .tile.you { grid-column: span 3; }
@@ -267,10 +278,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
       <div class="level">
         <div class="level-head"><h3>Patrocinador presentador</h3><p>Solo uno</p></div>
         <article class="presenting" id="pkg-presenting">
-          <img src="img/aerial.jpg" alt="La primera edición vista desde el dron a la hora dorada: graderías llenas alrededor de la arena y un parqueo lleno de carros" loading="lazy">
+          <div class="shot">
+            <img src="img/bull-night.jpg" alt="Un jinete sobre un toro en plena monta de noche, con las graderías llenas" loading="lazy">
+            <div class="lockup"><img src="img/rodeo-logo.png" alt="Renaissance Rodeo"><span>Presentado por</span><b id="your-brand">Su marca</b></div>
+          </div>
           <div class="body">
-            <h4>Renaissance Rodeo, presentado por su marca</h4>
-            <p class="price">$30,000</p>
+            <div>
+              <h4>Renaissance Rodeo, presentado por su marca</h4>
+              <p class="price">$30,000</p>
+            </div>
             <ul class="gets">
               <li>Su marca en el nombre del evento</li>
               <li>Logo en entradas, afiche, sitio web, portón y tarima</li>
@@ -303,7 +319,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
           <li class="moment" id="pkg-fire"><img src="img/fire-h.jpg" alt="El anillo de fuego en la arena de noche" loading="lazy"><div class="t"><h4>Anillo de Fuego</h4><div class="cost"><span class="price">$10,000</span><span class="extra">10 VIP</span></div><p>El momento que todos grabaron.</p></div></li>
           <li class="moment" id="pkg-vip"><img src="img/vip-grill.jpg" alt="Parrilleros cortando carne en la parrilla VIP" loading="lazy"><div class="t"><h4>Parrilla y bares VIP</h4><div class="cost"><span class="price">$10,000</span><span class="extra">10 VIP</span></div><p>Donde conferencistas e inversionistas pasan la noche.</p></div></li>
           <li class="moment" id="pkg-boats"><img src="img/boats.jpg" alt="Una lancha pintada bajo la bandera salvadoreña en el Lago de Ilopango" loading="lazy"><div class="t"><h4>Lanchas al atardecer</h4><div class="cost"><span class="price">$8,000</span><span class="extra">8 VIP</span></div><p>Paseos por el lago a la hora dorada.</p></div></li>
-          <li class="moment" id="pkg-shuttles"><img src="img/shuttle-parking.jpg" alt="El lugar visto desde el dron, con el parqueo lleno" loading="lazy"><div class="t"><h4>Transporte</h4><div class="cost"><span class="price">$8,000</span><span class="extra">6 VIP</span></div><p>Del foro al rodeo, ida y vuelta. También en especie.</p></div></li>
+          <li class="moment" id="pkg-shuttles"><img src="img/shuttle-es.jpg" alt="Dibujo de una van de transporte con su logo al costado" loading="lazy"><div class="t"><h4>Transporte</h4><div class="cost"><span class="price">$8,000</span><span class="extra">6 VIP</span></div><p>Del foro al rodeo, ida y vuelta. También en especie.</p></div></li>
           <li class="moment" id="pkg-fireworks"><img src="img/fireworks.jpg" alt="Fuegos artificiales sobre la tarima de la arena, jinetes a contraluz" loading="lazy"><div class="t"><h4>Fuegos artificiales</h4><div class="cost"><span class="price">$6,000</span><span class="extra">6 VIP</span></div><p>El cielo sobre la arena.</p></div></li>
           <li class="moment" id="pkg-battle"><img src="img/battle-v6.jpg" alt="Dos mujeres jalando la cuerda en la arena, con la cerca llena de público" loading="lazy"><div class="t"><h4>Batalla de la Noche</h4><div class="cost"><span class="price">$5,000</span><span class="extra">5 VIP</span></div><p>El jalón de cuerda de mujeres.</p></div></li>
           <li class="moment" id="pkg-heli"><img src="img/helicopter.jpg" alt="Un helicóptero en la grama del lugar" loading="lazy"><div class="t"><h4>Helicóptero</h4><div class="cost"><span class="price">En especie</span></div><p>Vuelos sobre el lago. Prioridad al patrocinador anterior.</p></div></li>
