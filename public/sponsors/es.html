@@ -7,262 +7,187 @@
 <meta name="description" content="Paquetes de patrocinio para la segunda edición del Renaissance Rodeo. Domingo 31 de enero de 2027, Apulo, Lago de Ilopango.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Patrocine el Renaissance Rodeo">
-<meta property="og:description" content="Ponga su marca en la noche que todos graban. Domingo 31 de enero de 2027, Apulo, Lago de Ilopango.">
+<meta property="og:description" content="Su marca en el rodeo. Domingo 31 de enero de 2027, Apulo, Lago de Ilopango.">
 <meta property="og:image" content="https://partners.renaissance.rodeo/sponsors/img/aerial.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://partners.renaissance.rodeo/sponsors/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0E1729">
+<meta name="theme-color" content="#142139">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Patrocine el Rodeo</title>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
-/* Sponsor menu in three levels: presenting, a named moment, partner. Scan it in two minutes. */
+/* Sponsor page, same look as renaissance.rodeo: cream and dark blue take turns, red is for buttons, square corners. */
 :root {
-  --paper: #F2F4F6; --surface: #FFFFFF; --ink: #142139; --muted: #5A6578; --line: #D7DCE3;
-  --red: #B92E27; --lake: #1E5A86; --gold: #9A6B12; --on-photo: #FFFFFF; --night: #0E1729; --logo-tile: #FFFFFF;
-  --shade: rgba(10, 18, 34, 0.72);
+  --paper: #F8F4EC; --surface: #FFFFFF; --ink: #142139; --navy: #142139; --muted: #5C574D; --line: #DFD7C8;
+  --red: #B8322A; --gold: #F0C987; --soft: #D5DCE8; --edge: rgba(255,255,255,.14);
   --display: "Alfa Slab One", "Rockwell", "Roboto Slab", Georgia, serif;
   --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
   --label: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --paper: #0D1525; --surface: #152038; --ink: #E8ECF2; --muted: #9AA6B8; --line: #26334D; --red: #E5564B; --lake: #74AEDC; --gold: #E0B45A; color-scheme: dark; }
-}
-:root[data-theme="dark"] { --paper: #0D1525; --surface: #152038; --ink: #E8ECF2; --muted: #9AA6B8; --line: #26334D; --red: #E5564B; --lake: #74AEDC; --gold: #E0B45A; color-scheme: dark; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; }
-.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
-h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.08; text-wrap: balance; margin: 0; }
-h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
-h3 { font-family: var(--label); font-weight: 700; font-size: 1.25rem; letter-spacing: 0.02em; margin: 0; }
-p { margin: 0; }
-figure { margin: 0; }
-.eyebrow { font-family: var(--label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.85rem; color: var(--red); }
-section { padding-block: clamp(48px, 8vw, 88px); }
-section + section { border-top: 1px solid var(--line); }
-.head { display: grid; gap: 12px; max-width: 46rem; margin-bottom: 32px; }
-.lede { color: var(--muted); font-size: 1.1rem; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; }
+.wrap { max-width: 1064px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3, h4, p, figure, ul, ol { margin: 0; }
+ul, ol { list-style: none; padding: 0; }
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.75rem, 4vw, 2.7rem); line-height: 1.08; text-wrap: balance; }
+h3, h4 { font-family: var(--label); font-weight: 700; line-height: 1.2; }
+section { padding-block: clamp(44px, 6vw, 80px); }
+.lede { margin-top: 12px; color: var(--muted); font-size: 1.12rem; max-width: 46ch; }
+.blue { background: var(--navy); color: #fff; }
+.btn { display: inline-block; background: var(--red); color: #fff; font-family: var(--label); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; padding: 13px 20px; white-space: nowrap; }
+.btn:hover { filter: brightness(1.08); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
-/* Hero */
-.hero { position: relative; color: var(--on-photo); background: var(--night); overflow: hidden; }
-.hero .wrap { position: relative; padding-block: clamp(40px, 6vw, 72px); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: center; }
-.hero .copy { position: relative; z-index: 1; display: grid; gap: 18px; min-width: 0; }
-.hero .eyebrow { color: var(--on-photo); opacity: 0.92; }
-.hero .rodeo { height: clamp(96px, 16vw, 160px); width: auto; filter: brightness(0) invert(1); display: block; }
-.hero h1 { font-size: clamp(2.2rem, 5.6vw, 3.8rem); max-width: 16ch; }
-.hero .sub { font-size: clamp(1.1rem, 2.2vw, 1.3rem); max-width: 36rem; }
-.date { display: inline-flex; flex-wrap: wrap; gap: 10px 14px; font-family: var(--label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.95rem; }
-.date span { border: 1px solid rgba(255,255,255,0.55); padding: 6px 12px; border-radius: 3px; }
-.reel { position: relative; width: 100%; max-width: 420px; justify-self: end; aspect-ratio: 4 / 5; border-radius: 3px; overflow: hidden; }
-.reel video { width: 100%; height: 100%; object-fit: cover; display: block; }
-@media screen and (max-width: 820px) {
-  .hero { min-height: min(92vh, 820px); display: flex; align-items: flex-end; }
-  .hero .wrap { position: static; grid-template-columns: minmax(0, 1fr); width: 100%; padding-top: 34vh; }
-  .reel { position: absolute; inset: 0; max-width: none; aspect-ratio: auto; border-radius: 0; z-index: 0; }
-  .reel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,18,34,0.1) 0%, rgba(10,18,34,0.4) 40%, var(--shade) 75%); }
-}
-
-.lang { position: absolute; z-index: 3; top: calc(14px + env(safe-area-inset-top, 0px)); right: max(20px, env(safe-area-inset-right, 0px)); color: var(--on-photo); font-family: var(--label); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; text-decoration: none; border: 1px solid rgba(255,255,255,0.5); border-radius: 3px; padding: 4px 10px; background: rgba(10,18,34,0.35); }
-.lang:hover { border-color: #FFFFFF; }
-.lang:focus-visible { outline: 3px solid var(--lake); outline-offset: 3px; }
+/* Header: the same film as the main site */
+.hero { position: relative; overflow: hidden; color: #fff; background: var(--navy) url("img/hero-wide-poster-v3.jpg") center / cover; min-height: min(85vh, 1000px); display: flex; align-items: center; }
+.hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,33,57,.94) 0%, rgba(20,33,57,.76) 45%, rgba(20,33,57,.2) 100%); }
+.hero .wrap { position: relative; z-index: 2; width: 100%; padding-block: clamp(96px, 9vw, 130px) clamp(64px, 7vw, 96px); }
+.hero .rodeo { display: block; height: clamp(150px, 17vw, 230px); width: auto; margin-bottom: 28px; filter: brightness(0) invert(1); }
+.hero h1 { font-family: var(--label); font-weight: 600; font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.15; color: var(--gold); }
+.hero .when { margin-top: 10px; font-family: var(--label); font-weight: 600; font-size: clamp(1.1rem, 1.8vw, 1.4rem); line-height: 1.35; }
+.ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 30px; }
+.plain { color: #fff; font-family: var(--label); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.5); padding: 4px 0; }
+.plain:hover { color: var(--gold); }
+.lang { position: absolute; z-index: 3; top: calc(14px + env(safe-area-inset-top, 0px)); right: max(20px, env(safe-area-inset-right, 0px)); color: #fff; font-family: var(--label); font-weight: 600; font-size: .95rem; text-decoration: none; border: 1px solid rgba(255,255,255,.5); padding: 4px 10px; }
+.lang:hover { border-color: #fff; }
 
 /* Personal note (only with ?for=) */
-.for { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 26px; }
-.for + section { border-top: 0; }
-.for .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 28px; align-items: center; }
-.for h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
-.for p.why { color: var(--muted); margin-top: 6px; max-width: 46rem; }
-.for-logo { display: inline-block; background: #0E1729; padding: 16px 20px; border-radius: 6px; margin-bottom: 14px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.for { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 32px; }
+.for .wrap { display: flex; justify-content: space-between; align-items: center; gap: 18px 40px; }
+.for h2 { font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+.for .eyebrow { display: none; }
+.for .why { margin-top: 8px; color: var(--muted); max-width: 62ch; }
+.for-logo { display: inline-block; background: var(--navy); padding: 16px 20px; margin-bottom: 14px; }
 .for-logo[hidden] { display: none; }
 .for-logo img { display: block; width: 240px; height: auto; }
-.btn { display: inline-block; background: var(--red); color: #FFFFFF; font-family: var(--label); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 12px 18px; border-radius: 3px; white-space: nowrap; }
-@media screen and (max-width: 640px) { .for .wrap { grid-template-columns: minmax(0, 1fr); } .btn { justify-self: start; } }
 
-/* Proof */
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 3px solid var(--ink); }
-.stat { padding: 20px 20px 4px 0; display: grid; gap: 6px; align-content: start; min-width: 0; }
-.stat + .stat { padding-left: 20px; border-left: 1px solid var(--line); }
-.num { font-family: var(--display); font-size: clamp(2.1rem, 5vw, 3.1rem); line-height: 1; font-variant-numeric: tabular-nums; }
-.stat .what { font-family: var(--label); font-weight: 600; font-size: 1.05rem; }
-.stat .note { color: var(--muted); font-size: 0.92rem; }
-.film { margin-top: 36px; display: grid; gap: 10px; }
-.film video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 3px; background: var(--night); }
-.film figcaption { font-size: 0.9rem; color: var(--muted); }
-.film figcaption b { color: var(--ink); }
-.aud { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
-.aud div { padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--lake); border-radius: 3px; display: grid; gap: 4px; }
-.aud p { color: var(--muted); }
-.lore { margin-top: 22px; max-width: 60ch; font-size: 1.1rem; line-height: 1.5; padding-left: 16px; border-left: 3px solid var(--gold, #B08A2E); }
-.guest { margin: 22px 0 0; max-width: 64ch; display: flex; gap: 14px; align-items: flex-start; }
-.guest img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--gold, #B08A2E); }
-.guest p { font-size: 1.05rem; line-height: 1.5; }
-.guest cite { display: block; margin-top: 4px; font-style: normal; font-family: var(--label); font-weight: 600; color: var(--muted); font-size: .95rem; }
-@media (max-width: 560px) { section blockquote p { font-family: var(--body); font-weight: 600; font-size: 1.02rem; line-height: 1.45; } .guest { gap: 11px; } .guest img { width: 40px; height: 40px; } .guest p { font-size: .98rem; } }
+/* Who comes */
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
+.stat b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(2.3rem, 5.6vw, 3.6rem); line-height: 1; }
+.stat span { display: block; margin-top: 8px; font-family: var(--label); font-weight: 600; font-size: 1.1rem; line-height: 1.25; }
 
-/* Levels */
-.level { margin-top: 44px; display: grid; gap: 16px; }
-.level:first-of-type { margin-top: 0; }
-.level-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; border-bottom: 2px solid var(--ink); padding-bottom: 10px; }
-.level-head h3 { font-size: 1.5rem; }
-.level-head p { color: var(--muted); }
-.price b { font-family: var(--display); font-weight: 400; font-size: 1.5rem; line-height: 1; font-variant-numeric: tabular-nums; }
-.price span { display: block; font-family: var(--label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
-.presenting { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 3px; overflow: hidden; scroll-margin-top: 20px; }
-.presenting > img { width: 100%; height: 100%; min-height: 260px; object-fit: cover; display: block; }
-.presenting .body { padding: 26px; display: grid; gap: 14px; align-content: start; }
-.presenting .price b { font-size: clamp(1.8rem, 3.6vw, 2.4rem); }
-.gets { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
-.gets li { padding-left: 22px; position: relative; }
-.gets li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--red); }
-.presenting .gets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 20px; }
-.includes { color: var(--muted); font-size: 0.97rem; }
-.includes b { color: var(--ink); font-weight: 600; }
-.moments { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.moment { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 10px 18px 10px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; scroll-margin-top: 20px; min-width: 0; }
-.moment img { width: 112px; height: 84px; object-fit: cover; border-radius: 2px; display: block; }
-.moment h4 { margin: 0; font-family: var(--label); font-weight: 700; font-size: 1.15rem; }
-.moment p { color: var(--muted); font-size: 0.93rem; line-height: 1.4; }
-.moment .price { text-align: right; }
-.moment .price b { font-size: 1.25rem; }
-.moment.taken img { filter: grayscale(0.7) brightness(0.85); }
-.moment.taken .price b { color: var(--muted); font-size: 1rem; font-family: var(--label); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
-.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.tier { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--lake); border-radius: 3px; padding: 20px; display: grid; gap: 10px; align-content: start; scroll-margin-top: 20px; min-width: 0; }
-.tier > p { color: var(--muted); font-size: 0.95rem; }
-.picked { outline: 3px solid var(--red); outline-offset: -1px; position: relative; }
-.picked::after { content: "Nuestra propuesta para usted"; position: absolute; top: -11px; left: 14px; background: var(--red); color: #FFFFFF; font-family: var(--label); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; padding: 3px 8px; border-radius: 2px; }
-.note-every { margin-top: 18px; color: var(--muted); font-size: 0.95rem; }
-.note-every b { color: var(--ink); }
-
-/* Partners + deadlines */
-.logos { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
-.tile { background: var(--logo-tile); border: 1px solid var(--line); border-radius: 3px; height: 72px; display: flex; align-items: center; justify-content: center; padding: 10px; }
+/* Edition 1 */
+.first { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 36px; align-items: center; margin-top: 28px; }
+.film video, .film img { width: 100%; aspect-ratio: 16 / 9; display: block; object-fit: cover; background: #0E1729; }
+.said p { font-size: 1.2rem; line-height: 1.45; }
+.said cite { display: block; margin-top: 12px; font-style: normal; font-family: var(--label); font-weight: 600; color: var(--gold); }
+.logos { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; margin-top: 36px; }
+.tile { background: #fff; color: var(--ink); height: 78px; display: flex; align-items: center; justify-content: center; padding: 10px; text-decoration: none; min-width: 0; }
 .tile img { max-height: 100%; max-width: 100%; object-fit: contain; display: block; }
-.tile .word { font-family: var(--display); color: #142139; font-size: 0.85rem; text-align: center; line-height: 1.1; }
-blockquote { margin: 22px 0 0; padding: 18px 22px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 3px; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
-blockquote p { font-family: var(--display); font-size: 1.2rem; }
-blockquote cite { font-style: normal; font-family: var(--label); font-weight: 600; color: var(--muted); }
+.tile .word { font-family: var(--display); font-size: .85rem; line-height: 1.1; text-align: center; }
+.tile.you { background: none; border: 1px dashed var(--gold); color: var(--gold); font-family: var(--label); font-weight: 600; text-align: center; line-height: 1.15; }
+.tile.you:hover { background: rgba(240,201,135,.12); }
 
-/* The day at Apulo: four places, each pointing at its packages */
-.zones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.zone { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 3px; padding: 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.zone p { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
-.zone .pk { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); color: var(--ink); font-family: var(--label); font-weight: 600; font-size: 0.95rem; line-height: 1.5; }
-.zone .pk span { display: block; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; }
-.zone .pk a { color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; }
-.zone .pk a:focus-visible { outline: 3px solid var(--lake); outline-offset: 2px; }
-.sub-h { margin: 44px 0 16px; font-size: 1.35rem; }
-.hero .btn { justify-self: start; }
-@media screen and (max-width: 900px) { .zones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Packages */
+.level { margin-top: 48px; }
+.level-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.level-head h3 { font-size: 1.55rem; }
+.level-head p { color: var(--muted); font-family: var(--label); font-weight: 600; white-space: nowrap; }
+.each { color: var(--muted); margin-top: 4px; }
+.price { font-family: var(--display); font-weight: 400; font-size: 1.3rem; line-height: 1.1; white-space: nowrap; }
+.extra { font-family: var(--label); font-weight: 600; font-size: .95rem; color: var(--muted); }
+.presenting { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--navy); color: #fff; scroll-margin-top: 24px; }
+.presenting > img { width: 100%; height: 100%; min-height: 280px; object-fit: cover; display: block; }
+.presenting .body { padding: clamp(20px, 3vw, 34px); align-self: center; }
+.presenting h4 { font-size: 1.45rem; text-wrap: balance; }
+.presenting .price { margin-top: 8px; font-size: clamp(1.9rem, 4vw, 2.6rem); color: var(--gold); }
+.gets { margin-top: 16px; display: grid; gap: 6px; }
+.gets li { position: relative; padding-left: 20px; }
+.gets li::before { content: ""; position: absolute; left: 0; top: .55em; width: 7px; height: 7px; background: #C9A96A; }
+.tiers, .moments { margin-top: 16px; display: grid; gap: 12px; }
+.tiers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.moments { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tier, .moment { background: var(--surface); border: 1px solid var(--line); scroll-margin-top: 24px; min-width: 0; }
+.tier { padding: 18px; display: grid; gap: 6px; align-content: start; }
+.tier h4, .moment h4 { font-size: 1.2rem; }
+.tier p, .moment p { color: var(--muted); font-size: .97rem; line-height: 1.4; }
+.moment { display: flex; flex-direction: column; }
+.moment img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.moment .t { padding: 14px 16px 16px; display: grid; gap: 5px; align-content: start; }
+.taken { opacity: .62; }
+.taken .price { font-family: var(--label); font-weight: 700; }
+.picked { position: relative; outline: 3px solid var(--red); outline-offset: 0; }
+.picked::after { content: "Nuestra propuesta para usted"; position: absolute; z-index: 1; top: -13px; left: 12px; background: var(--red); color: #fff; font-family: var(--label); font-weight: 700; font-size: .85rem; line-height: 1; padding: 6px 9px; }
+.all { margin-top: 28px; max-width: 60ch; }
 
-/* Close */
-.close { background: var(--ink); color: var(--paper); }
-.close .eyebrow { color: var(--paper); opacity: 0.8; }
-.close .grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: start; }
-.close h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
-.steps { list-style: none; margin: 22px 0 0; padding: 0; }
-.steps li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.18); }
-.steps time { font-family: var(--label); font-weight: 700; }
-.steps li.key time { color: #FF8A80; }
-.from { display: grid; gap: 14px; align-content: start; }
-.from .who { display: flex; gap: 16px; align-items: center; }
-.from .who img { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; }
-.from .note { font-size: 1.15rem; line-height: 1.45; }
-.from .addr { font-family: var(--label); font-weight: 600; font-size: 1.3rem; user-select: all; }
-.copy-btn { justify-self: start; font: inherit; font-family: var(--label); font-weight: 600; background: transparent; color: var(--paper); border: 1px solid currentColor; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
-.small { font-size: 0.85rem; opacity: 0.75; }
-footer { padding-block: 22px; font-size: 0.82rem; color: var(--muted); }
-.talk { position: fixed; z-index: 20; right: calc(max(16px, env(safe-area-inset-right, 0px)) + 4px); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--red); color: #FFFFFF; font-family: var(--label); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.95rem; text-decoration: none; padding: 12px 18px; border-radius: 999px; box-shadow: 0 6px 20px rgba(10,18,34,0.3); transition: opacity .2s, transform .2s; }
-.talk.away { opacity: 0; pointer-events: none; transform: translateY(8px); }
-.talk:focus-visible, .copy-btn:focus-visible, .btn:focus-visible { outline: 3px solid var(--lake); outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { .talk { transition: none; } html { scroll-behavior: auto; } }
+/* Dates and contact */
+.end { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px 64px; }
+.dates { margin-top: 22px; }
+.dates li { display: grid; grid-template-columns: 8.2rem minmax(0, 1fr); gap: 12px; padding: 13px 0; border-top: 1px solid var(--edge); }
+.dates time { font-family: var(--label); font-weight: 700; font-size: 1.1rem; color: var(--gold); }
+.who { display: flex; gap: 16px; align-items: center; margin-top: 22px; }
+.who img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; flex: none; }
+.who b { font-family: var(--label); font-size: 1.25rem; }
+.who span { display: block; color: var(--soft); font-size: .97rem; }
+.addr { margin-top: 20px; font-family: var(--label); font-weight: 600; font-size: clamp(1.3rem, 5.6vw, 1.6rem); overflow-wrap: anywhere; }
+.addr a { color: var(--gold); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.copy-btn { font: inherit; font-family: var(--label); font-weight: 600; background: none; color: #fff; border: 1px solid rgba(255,255,255,.5); padding: 8px 14px; cursor: pointer; text-decoration: none; }
+.copy-btn:hover { border-color: #fff; }
+.foot { background: var(--navy); color: #B9C3D6; padding-bottom: 32px; font-size: .84rem; line-height: 1.5; }
+.foot .in { border-top: 1px solid var(--edge); padding-top: 22px; display: grid; gap: 10px; }
+.foot a { color: inherit; }
+.foot .links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--label); font-weight: 600; font-size: 1rem; }
+.foot .links a { color: #fff; text-decoration: none; }
+.foot .links a:hover { color: var(--gold); }
+.talk { position: fixed; z-index: 20; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 6px 20px rgba(10,18,34,.3); transition: opacity .2s; }
+.talk.away { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .talk { transition: none; } }
 
-@media screen and (max-width: 900px) { .moments { grid-template-columns: minmax(0, 1fr); } .logos { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
-@media screen and (max-width: 820px) {
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stat:nth-child(3) { padding-left: 0; border-left: 0; }
-  .presenting { grid-template-columns: minmax(0, 1fr); }
-  .presenting > img { min-height: 0; aspect-ratio: 16 / 9; }
-  .close .grid { grid-template-columns: minmax(0, 1fr); }
-  .tiers { grid-template-columns: minmax(0, 1fr); }
-}
-@media screen and (max-width: 560px) {
-  .aud, .presenting .gets { grid-template-columns: minmax(0, 1fr); }
-  .moment { grid-template-columns: 84px minmax(0, 1fr); padding-right: 12px; }
-  .moment img { width: 84px; height: 84px; }
-  .moment .price { grid-column: 2; text-align: left; }
-  .moment .price span { display: inline; margin-left: 8px; }
-  .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .steps li { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .stat { padding-right: 12px; } .stat + .stat { padding-left: 12px; } .stat:nth-child(3) { padding-left: 0; }
-}
-
-/* Footer */
-.foot { padding-block: 36px 28px; color: var(--muted); }
-.foot .wrap { display: grid; gap: 14px; }
-.foot-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.foot-logo { height: 46px; width: auto; display: block; }
-.foot-tag { font-family: var(--label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.82rem; color: var(--ink); }
-.foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--label); font-weight: 600; font-size: 0.98rem; }
-.foot-links a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
-.foot-links a:hover { border-color: var(--red); }
-.foot-credits { font-size: 0.78rem; line-height: 1.5; max-width: 60rem; }
-.foot-credits a { color: inherit; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .foot-logo { filter: brightness(0) invert(0.92); } }
-:root[data-theme="dark"] .foot-logo { filter: brightness(0) invert(0.92); }
-.btns { display: flex; flex-wrap: wrap; gap: 10px; }
-a.copy-btn { text-decoration: none; display: inline-block; }
-.print-only { display: none; }
-
-/* Print and PDF: desktop layout on tall pages, posters in place of video */
-/* Phones: the three package lists become swipe rows (like the photos on the event site), so the menu is about 3 screens, not 9 */
-.swipe { display: none; }
-@media screen and (max-width: 640px) {
-  .level { margin-top: 30px; gap: 12px; }
-  .level-head h3 { font-size: 1.3rem; }
-  .presenting > img { aspect-ratio: 2 / 1; }
-  .presenting .body { padding: 18px; gap: 10px; }
-  .presenting .gets { gap: 4px; font-size: .93rem; }
-  .tiers, .moments, .zones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -20px; padding: 14px 20px 4px; scroll-padding-inline: 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .tiers::-webkit-scrollbar, .moments::-webkit-scrollbar, .zones::-webkit-scrollbar { display: none; }
-  .zone { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; }
-  .sub-h { margin-top: 32px; }
-  .tier { flex: 0 0 74%; scroll-snap-align: start; padding: 14px 16px; gap: 6px; }
-  .tier > p { font-size: .9rem; }
-  .moment { flex: 0 0 72%; scroll-snap-align: start; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
-  .moment img { width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 2px 2px 0 0; }
-  .moment > div:not(.price) { padding: 10px 12px 0; }
-  .moment .price { grid-column: auto; text-align: left; padding: 6px 12px 12px; margin-top: auto; }
-  .moment .price span { display: inline; margin-left: 8px; }
+@media screen and (max-width: 900px) { .moments { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media screen and (max-width: 760px) {
+  .hero { min-height: 0; background-image: url("img/hero-phone-poster-v2.jpg"); }
+  .hero::after { background: linear-gradient(180deg, rgba(20,33,57,.35) 0%, rgba(16,22,38,.5) 45%, rgba(8,9,14,.7) 100%); }
+  .hero .wrap { padding-block: 100px 60px; }
+  .hero .rodeo { height: auto; width: min(100%, 290px); margin-bottom: 24px; }
+  .for .wrap { display: block; } .for .btn { margin-top: 16px; }
+  .first, .end, .presenting { grid-template-columns: minmax(0, 1fr); }
+  .first { gap: 22px; }
+  .film { margin-inline: -20px; }
+  .presenting > img { min-height: 0; aspect-ratio: 2 / 1; }
   .logos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .swipe { display: block; margin-top: -4px; color: var(--muted); font-family: var(--label); font-weight: 600; font-size: .9rem; letter-spacing: .04em; }
+  .tile { height: 62px; padding: 7px; } .tile .word { font-size: .64rem; }
+  .tile.you { grid-column: span 3; }
 }
+/* Phones: every package is a short row, nothing hides behind a swipe */
+@media screen and (max-width: 640px) {
+  .stats { gap: 14px; margin-top: 28px; }
+  .stat b { font-size: clamp(1.6rem, 8.4vw, 2.3rem); } .stat span { font-size: .98rem; }
+  .level { margin-top: 38px; }
+  .tiers, .moments { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .tier { padding: 13px 14px; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 14px; }
+  .tier h4 { grid-column: 1; grid-row: 1; } .tier .cost { grid-column: 2; grid-row: 1 / span 2; text-align: right; } .tier p { grid-column: 1; grid-row: 2; }
+  .moment { flex-direction: row; align-items: stretch; }
+  .moment img { width: 92px; aspect-ratio: auto; height: auto; min-height: 84px; flex: none; }
+  .moment .t { flex: 1; min-width: 0; padding: 12px 14px; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; align-content: center; }
+  .moment h4 { grid-column: 1; grid-row: 1; } .moment .cost { grid-column: 2; grid-row: 1 / span 2; text-align: right; } .moment p { grid-column: 1; grid-row: 2; }
+  .tier h4, .moment h4 { font-size: 1.1rem; } .tier p, .moment p { font-size: .92rem; }
+  .price { font-size: 1.12rem; } .extra { font-size: .88rem; }
+  .picked { margin-top: 12px; }
+  .talk { padding: 10px 15px; font-size: .9rem; }
+}
+.cost .extra { display: block; margin-top: 2px; }
+
+.print-only { display: none !important; }
 @media print {
   @page { size: 1280px 1810px; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html { scroll-behavior: auto; }
-  body { background: var(--paper); }
-  video, .talk, .btns, .for .btn, .hero .btn, .lang { display: none !important; }
+  video, .talk, .btns, .for .btn, .ctas, .lang { display: none !important; }
   .print-only { display: block !important; }
-  .reel img.print-only { width: 100%; height: 100%; object-fit: cover; }
-  .film img.print-only { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 3px; }
-  .level, section, .foot, .presenting, .moment, .tier, .deal, .vip, .stats, .film, .zone, .logos { break-inside: avoid; }
-  .hero { min-height: 1810px; display: flex; align-items: center; break-after: page; }
-  .hero .wrap { width: 100%; }
-  .reel { max-width: 520px; }
-  .print-qr { display: flex !important; gap: 16px; align-items: center; margin-top: 8px; }
-  .print-qr img { width: 96px; height: 96px; background: #FFFFFF; padding: 6px; border-radius: 3px; }
-}
-/* Narrow phones (about 400 px and less) */
-@media screen and (max-width: 400px) {
-  .talk { font-size: 0.82rem; padding: 9px 14px; }
-  .moment .price span { display: block; margin: 2px 0 0; }
-  .tile { padding: 6px; }
-  .tile .word { font-size: 0.62rem; overflow-wrap: normal; }
+  .hero { min-height: 1330px; }
+  #first, .level, .presenting, .moment, .tier, .stats, .end { break-inside: avoid; }
+  #contact { break-before: page; min-height: 1600px; display: flex; align-items: center; }
+  #contact .wrap { width: 100%; }
+  footer { box-sizing: border-box; min-height: 209px; }
+  .level:has(#pkg-vehicle) { break-before: page; padding-top: 90px; }
+  .print-qr.print-only { display: flex !important; gap: 16px; align-items: center; margin-top: 18px; }
+  .print-qr img { width: 96px; height: 96px; background: #fff; padding: 6px; }
 }
 </style>
 
@@ -270,18 +195,12 @@ a.copy-btn { text-decoration: none; display: inline-block; }
 <body>
 <header class="hero">
   <a class="lang" id="lang" href="./" hreflang="en" lang="en">English</a>
+  <video id="reel" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="img/hero-phone-v3.mp4" type="video/mp4" media="(max-width: 760px)"><source src="img/hero-wide-v4.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">Patrocinio · Segunda edición · Con Plan ₿ Forum</p>
-      <img class="rodeo" src="img/rodeo-logo.png" alt="Renaissance Rodeo">
-      <h1>Ponga su marca en la noche que todos graban.</h1>
-      <p class="sub">3,500 personas en un rodeo salvadoreño en el parque Apulo, a la orilla del Lago de Ilopango, el domingo después del Plan ₿ Forum. Los bitcoiners internacionales del foro y las familias salvadoreñas en las mismas graderías, desde las 2 de la tarde hasta la noche.</p>
-      <div class="date"><span>Domingo 31 de enero de 2027</span><span>Apulo, Lago de Ilopango</span><span>Con Plan ₿ Forum</span></div>
-      <a class="btn" href="#menu">Ver los paquetes</a>
-    </div>
-    <div class="reel">
-      <video id="reel" src="img/hero-sponsor.mp4" poster="img/hero-sponsor-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Primera edición: un toro saliendo del cajón, el anillo de fuego, la parrilla VIP, la batalla de mujeres y las graderías llenas de noche"></video><img class="print-only" src="img/hero-sponsor-poster.jpg" alt="">
-    </div>
+    <img class="rodeo" src="img/rodeo-logo.png" alt="Renaissance Rodeo">
+    <h1>Su marca en el rodeo</h1>
+    <p class="when">Dom 31 ene 2027 · Lago de Ilopango<br>El día después del Plan ₿ Forum</p>
+    <div class="ctas"><a class="btn" href="#menu">Ver paquetes</a><a class="plain" href="#first">Ver edición 1 ▸</a></div>
   </div>
 </header>
 
@@ -300,43 +219,23 @@ a.copy-btn { text-decoration: none; display: inline-block; }
 
   <section>
     <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Segunda edición · En alianza con Plan ₿ Forum</p>
-        <h2>Esta vez, viene todo el foro.</h2>
-      </div>
+      <h2>Bitcoiners y ganaderos, en las mismas graderías</h2>
+      <p class="lede">Fundadores e inversionistas del Plan ₿ Forum. Familias y ganaderos de los alrededores del lago.</p>
       <div class="stats">
-        <div class="stat"><span class="num">3,500</span><span class="what">personas esperadas</span><span class="note">el domingo 31 de enero</span></div>
-        <div class="stat"><span class="num">2,500</span><span class="what">asistentes del Plan ₿ Forum</span><span class="note">invitados por el foro</span></div>
-        <div class="stat"><span class="num">2 p. m.</span><span class="what">abren las puertas</span><span class="note">hasta la noche</span></div>
-        <div class="stat"><span class="num">30 min</span><span class="what">de San Salvador</span><span class="note">a la orilla del Lago de Ilopango</span></div>
+        <p class="stat"><b>3,500</b><span>personas esperadas</span></p>
+        <p class="stat"><b>2,500</b><span>invitadas por Plan ₿ Forum</span></p>
+        <p class="stat"><b>~860</b><span>vinieron a la edición 1</span></p>
       </div>
-      <div class="aud">
-        <div><h3>El público bitcoiner internacional</h3><p>Fundadores, inversionistas y desarrolladores del Plan ₿ Forum, con el domingo libre después de dos días de charlas.</p></div>
-        <div><h3>Familias salvadoreñas y ganaderos</h3><p>Gente de los pueblos del lago y del mundo ganadero. El rodeo es su tradición.</p></div>
-      </div>
-      <p class="lore">El Salvador vive su renacimiento, y el rodeo es como el país siempre lo ha celebrado. El 31 de enero, los dos públicos lo celebran juntos, con su marca en la noche.</p>
-      <figure class="guest"><img src="img/voices/jethro.jpg" alt="" width="52" height="52"><figcaption><p>“Había visitantes de Honduras y Guatemala, muchísimos salvadoreños mezclados, una mezcla hermosa de culturas con bitcoiners internacionales.”</p><cite>Jethro Toro, invitado en la edición 1 (traducido)</cite></figcaption></figure>
     </div>
   </section>
 
-  <section>
+  <section class="blue" id="first">
     <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Primera edición · 13 de noviembre de 2026</p>
-        <h2>La primera llenó las graderías.</h2>
+      <h2>La primera estuvo llena</h2>
+      <div class="first">
+        <figure class="film"><video src="img/reel.mp4" poster="img/reel-poster.jpg" controls playsinline preload="none" aria-label="La primera edición en 40 segundos: la arena llena vista desde el dron, la parrilla y la carpa VIP, el anillo de fuego, los jinetes rezando, la monta de toros, las graderías de noche, los fuegos artificiales y la batalla de mujeres"></video><img class="print-only" src="img/reel-poster.jpg" alt=""></figure>
+        <figure class="said"><p>“Fue increíble ver a gente de todo el mundo reunirse para conocer otra cara de El Salvador…”</p><cite>Club Cocal, patrocinador principal de la edición 1 (traducido)</cite></figure>
       </div>
-      <div class="stats">
-        <div class="stat"><span class="num">860+</span><span class="what">asistentes</span><span class="note">contados en la entrada</span></div>
-        <div class="stat"><span class="num">600</span><span class="what">salvadoreños</span><span class="note">familias y ganaderos</span></div>
-        <div class="stat"><span class="num">31k</span><span class="what">vistas en X</span><span class="note">en doce días, sobre todo en publicaciones de asistentes</span></div>
-        <div class="stat"><span class="num">13</span><span class="what">patrocinadores</span><span class="note">reconocidos en tarima y en redes</span></div>
-      </div>
-      <figure class="film">
-        <video src="img/reel.mp4" poster="img/reel-poster.jpg" controls playsinline preload="none" aria-label="La primera edición en 40 segundos: la arena llena vista desde el dron, la parrilla y la carpa VIP, el anillo de fuego, los jinetes rezando, la monta de toros, las graderías de noche, los fuegos artificiales y la batalla de mujeres"></video><img class="print-only" src="img/reel-poster.jpg" alt="">
-        <figcaption><b>La primera edición en 40 segundos.</b> Con sonido, por el público y la cumbia.</figcaption>
-      </figure>
-      <figure class="guest"><img src="img/voices/jethro.jpg" alt="" width="52" height="52"><figcaption><p>“Al final estuvo lleno. … Había un equipo de producción increíble, uno de los mejores de Centroamérica.”</p><cite>Jethro Toro, invitado en la edición 1 (traducido)</cite></figcaption></figure>
-      <h3 class="sub-h">Trece patrocinadores apoyaron la primera.</h3>
       <div class="logos">
         <div class="tile"><img src="img/partners/clubcocal.png" alt="Club Cocal"></div>
         <div class="tile"><img src="img/partners/bitcoin-historico.png" alt="Bitcoin Histórico"></div>
@@ -347,53 +246,33 @@ a.copy-btn { text-decoration: none; display: inline-block; }
         <div class="tile"><img src="img/partners/tbhs.png" alt="The Bitcoin Hardware Store"></div>
         <div class="tile"><img src="img/partners/bitpoker.png" alt="BitPoker SV"></div>
         <div class="tile"><img src="img/partners/beefbackbetter.png" alt="Beef Back Better"></div>
-        <div class="tile"><img src="img/partners/chainduel.jpg" alt="Chain Duel"></div>
+        <div class="tile"><img src="img/partners/chainduel-v2.png" alt="Chain Duel"></div>
         <div class="tile"><span class="word">Los Compadres</span></div>
         <div class="tile"><span class="word">Casa Fuego</span></div>
         <div class="tile"><span class="word">Los Holandes</span></div>
+        <a class="tile you" href="#menu">Su logo aquí</a>
       </div>
-      <blockquote><p>“Fue increíble ver a gente de todo el mundo reunirse para conocer otra cara de El Salvador y celebrar las tradiciones que hacen único a este país.”</p><cite>Club Cocal, patrocinador principal (traducido)</cite></blockquote>
-    </div>
-  </section>
-
-  <section id="day">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Segunda edición · Parque Recreativo Apulo</p>
-        <h2>Un parque, cuatro lugares para que lo vean.</h2>
-        <p class="lede">El rodeo llena el estadio dentro de Apulo, un parque a la orilla del Lago de Ilopango. Qué pasa en cada lugar, y los paquetes que van con cada uno.</p>
-      </div>
-      <div class="zones">
-        <article class="zone"><h3>La arena</h3><p>Monta de toros, el Anillo de Fuego, la Batalla de la Noche, y después pólvora y cumbia, frente a graderías llenas.</p><p class="pk"><span>Paquetes</span><a href="#pkg-fire">Anillo de Fuego</a> · <a href="#pkg-battle">Batalla</a> · <a href="#pkg-fireworks">Pólvora</a></p></article>
-        <article class="zone"><h3>VIP</h3><p>Almuerzo y paseo en lancha por el lago antes de abrir, y luego una gradería con sombra y la mejor vista, con parrilla y bebidas todo el día.</p><p class="pk"><span>Paquetes</span><a href="#pkg-vip">Parrilla y bares VIP</a> · <a href="#pkg-boats">Lanchas al atardecer</a> · <a href="#pkg-heli">Helicóptero</a></p></article>
-        <article class="zone"><h3>El mercado</h3><p>El Bitcoin Farmers Market, pupusas y comida local, y los puestos de los aliados en el paseo alrededor de la arena.</p><p class="pk"><span>Paquetes</span><a href="#pkg-payments">Pagos en bitcoin</a> · <a href="#pkg-drinks">Refrescos</a></p></article>
-        <article class="zone"><h3>El parque</h3><p>Póker, cornhole y concursos dentro del parque Apulo, junto al lago, con transporte desde el foro, ida y vuelta.</p><p class="pk"><span>Paquetes</span><a href="#pkg-shuttles">Transporte</a> · <a href="#pkg-vehicle">Vehículo</a> · <a href="#pkg-beer">Cerveza</a></p></article>
-      </div>
-      <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
     </div>
   </section>
 
   <section id="menu">
     <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Las opciones</p>
-        <h2>Una marca por momento.</h2>
-        <p class="lede">Cuatro formas de participar. Cada paquete es exclusivo, con precios en dólares, pagaderos en bitcoin o por transferencia bancaria.</p>
-      </div>
+      <h2>Escoja su paquete</h2>
+      <p class="lede">Pague en bitcoin o por transferencia bancaria.</p>
 
       <div class="level">
-        <div class="level-head"><h3>1 · Patrocinador presentador</h3><p>Solo uno</p></div>
+        <div class="level-head"><h3>Patrocinador presentador</h3><p>Solo uno</p></div>
         <article class="presenting" id="pkg-presenting">
           <img src="img/aerial.jpg" alt="La primera edición vista desde el dron a la hora dorada: graderías llenas alrededor de la arena y un parqueo lleno de carros" loading="lazy">
           <div class="body">
-            <h3 style="font-size:1.6rem">Renaissance Rodeo, presentado por su marca</h3>
-            <div class="price"><b>$30,000</b></div>
+            <h4>Renaissance Rodeo, presentado por su marca</h4>
+            <p class="price">$30,000</p>
             <ul class="gets">
               <li>Su marca en el nombre del evento</li>
               <li>Logo en entradas, afiche, sitio web, portón y tarima</li>
               <li>Un momento en el micrófono de la arena</li>
-              <li>30 pases VIP</li>
               <li>Un espacio con su marca en la arena</li>
+              <li>30 pases VIP</li>
               <li>Prioridad para la tercera edición</li>
             </ul>
           </div>
@@ -401,80 +280,73 @@ a.copy-btn { text-decoration: none; display: inline-block; }
       </div>
 
       <div class="level">
-        <div class="level-head"><h3>2 · Patrocinador oficial</h3><p>Una marca por categoría</p></div>
-        <p class="includes"><b>Cada patrocinador oficial recibe</b> exclusividad de categoría en el evento, su producto en el lugar, su logo en el portón y en el sitio web, y 10 pases VIP.</p>
+        <div class="level-head"><h3>Patrocinador oficial</h3><p>Una marca por categoría</p></div>
+        <p class="each">Sin marcas rivales, su producto en el lugar, su logo en el portón y en el sitio web, 10 pases VIP.</p>
         <div class="tiers">
-          <article class="tier" id="pkg-vehicle"><h3>Vehículo oficial</h3><div class="price"><b>$12,000</b></div><p>Sus pickups en la entrada, en la arena y encabezando el desfile de apertura.</p></article>
-          <article class="tier" id="pkg-beer"><h3>Cerveza oficial</h3><div class="price"><b>$12,000</b><span>+ producto</span></div><p>La única cerveza en todos los bares y en la carpa VIP.</p></article>
-          <article class="tier" id="pkg-bank"><h3>Banco oficial</h3><div class="price"><b>$12,000</b></div><p>Su marca en las entradas y en las cajas, frente a 3,500 personas de dos mundos.</p></article>
-          <article class="tier" id="pkg-telecom"><h3>Red oficial</h3><div class="price"><b>$10,000</b></div><p>Su señal y wifi en la arena, y su nombre en cada transmisión y publicación.</p></article>
-          <article class="tier" id="pkg-payments"><h3>Pagos oficiales en bitcoin</h3><div class="price"><b>$10,000</b></div><p>Cada bar, parrilla y puesto cobra en bitcoin con su app.</p></article>
-          <article class="tier" id="pkg-drinks"><h3>Refrescos y agua oficiales</h3><div class="price"><b>$8,000</b><span>+ producto</span></div><p>Los únicos refrescos y agua, para las familias bajo el sol de la tarde.</p></article>
+          <article class="tier" id="pkg-vehicle"><h4>Vehículo</h4><div class="cost"><span class="price">$12,000</span></div><p>En la entrada, en la arena y al frente del desfile.</p></article>
+          <article class="tier" id="pkg-beer"><h4>Cerveza</h4><div class="cost"><span class="price">$12,000</span><span class="extra">+ producto</span></div><p>La única cerveza, en todos los bares y en VIP.</p></article>
+          <article class="tier" id="pkg-bank"><h4>Banco</h4><div class="cost"><span class="price">$12,000</span></div><p>Su marca en las entradas y en las cajas.</p></article>
+          <article class="tier" id="pkg-telecom"><h4>Red</h4><div class="cost"><span class="price">$10,000</span></div><p>Su señal y wifi, y su nombre en cada transmisión y publicación.</p></article>
+          <article class="tier" id="pkg-payments"><h4>Pagos en bitcoin</h4><div class="cost"><span class="price">$10,000</span></div><p>Cada bar, parrilla y puesto cobra con su app.</p></article>
+          <article class="tier" id="pkg-drinks"><h4>Refrescos y agua</h4><div class="cost"><span class="price">$8,000</span><span class="extra">+ producto</span></div><p>Los únicos en el rodeo.</p></article>
         </div>
-        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
       </div>
 
       <div class="level">
-        <div class="level-head"><h3>3 · Un momento con su nombre</h3><p>Un patrocinador por momento</p></div>
-        <p class="includes"><b>Cada momento incluye</b> su marca anunciada en vivo, su logo donde sucede, pases VIP y los videos del momento para sus redes.</p>
+        <div class="level-head"><h3>Un momento de la noche</h3><p>Una marca</p></div>
+        <p class="each">Su marca anunciada en vivo, su logo donde sucede y los videos para sus redes.</p>
         <ul class="moments">
-          <li class="moment" id="pkg-fire"><img src="img/fire-h.jpg" alt="El anillo de fuego en la arena de noche" loading="lazy"><div><h4>El Anillo de Fuego</h4><p>El momento que todos grabaron</p></div><div class="price"><b>$10,000</b><span>10 VIP</span></div></li>
-          <li class="moment" id="pkg-boats"><img src="img/boats.jpg" alt="Una lancha pintada bajo la bandera salvadoreña en el Lago de Ilopango" loading="lazy"><div><h4>Las Lanchas del Atardecer</h4><p>Paseos por el lago a la hora dorada</p></div><div class="price"><b>$8,000</b><span>8 VIP</span></div></li>
-          <li class="moment" id="pkg-vip"><img src="img/vip-grill.jpg" alt="Parrilleros cortando carne en la parrilla VIP" loading="lazy"><div><h4>La Parrilla y los Bares VIP</h4><p>Donde conferencistas e inversionistas pasan la noche</p></div><div class="price"><b>$10,000</b><span>10 VIP</span></div></li>
-          <li class="moment" id="pkg-fireworks"><img src="img/fireworks.jpg" alt="Fuegos artificiales sobre la tarima de la arena, jinetes a contraluz" loading="lazy"><div><h4>Los Fuegos Artificiales</h4><p>Iluminando el cielo sobre la arena</p></div><div class="price"><b>$6,000</b><span>6 VIP</span></div></li>
-          <li class="moment" id="pkg-battle"><img src="img/battle.jpg" alt="Mujeres compitiendo en la arena, con la carpa llena" loading="lazy"><div><h4>La Batalla de la Noche</h4><p>El jalón de cuerda de mujeres, lo que más gritaron las graderías</p></div><div class="price"><b>$5,000</b><span>5 VIP</span></div></li>
-          <li class="moment" id="pkg-shuttles"><img src="img/shuttle-parking.jpg" alt="El lugar visto desde el dron, con el parqueo lleno" loading="lazy"><div><h4>Los Shuttles</h4><p>Del foro a la arena, ida y vuelta, para miles</p></div><div class="price"><b>$8,000</b><span>o en especie · 6 VIP</span></div></li>
-          <li class="moment" id="pkg-heli"><img src="img/helicopter.jpg" alt="Un helicóptero en la grama del lugar" loading="lazy"><div><h4>El Helicóptero</h4><p>Vuelos sobre el lago, como mejora VIP</p></div><div class="price"><b>En especie</b><span>prioridad al patrocinador anterior</span></div></li>
-          <li class="moment taken" id="pkg-bull"><img src="img/bull-h.jpg" alt="Un jinete sobre un toro saliendo del cajón" loading="lazy"><div><h4>La Monta de Toros</h4><p>El evento principal</p></div><div class="price"><b>Reservado</b></div></li>
+          <li class="moment" id="pkg-fire"><img src="img/fire-h.jpg" alt="El anillo de fuego en la arena de noche" loading="lazy"><div class="t"><h4>Anillo de Fuego</h4><div class="cost"><span class="price">$10,000</span><span class="extra">10 VIP</span></div><p>El momento que todos grabaron.</p></div></li>
+          <li class="moment" id="pkg-vip"><img src="img/vip-grill.jpg" alt="Parrilleros cortando carne en la parrilla VIP" loading="lazy"><div class="t"><h4>Parrilla y bares VIP</h4><div class="cost"><span class="price">$10,000</span><span class="extra">10 VIP</span></div><p>Donde conferencistas e inversionistas pasan la noche.</p></div></li>
+          <li class="moment" id="pkg-boats"><img src="img/boats.jpg" alt="Una lancha pintada bajo la bandera salvadoreña en el Lago de Ilopango" loading="lazy"><div class="t"><h4>Lanchas al atardecer</h4><div class="cost"><span class="price">$8,000</span><span class="extra">8 VIP</span></div><p>Paseos por el lago a la hora dorada.</p></div></li>
+          <li class="moment" id="pkg-shuttles"><img src="img/shuttle-parking.jpg" alt="El lugar visto desde el dron, con el parqueo lleno" loading="lazy"><div class="t"><h4>Transporte</h4><div class="cost"><span class="price">$8,000</span><span class="extra">6 VIP</span></div><p>Del foro al rodeo, ida y vuelta. También en especie.</p></div></li>
+          <li class="moment" id="pkg-fireworks"><img src="img/fireworks.jpg" alt="Fuegos artificiales sobre la tarima de la arena, jinetes a contraluz" loading="lazy"><div class="t"><h4>Fuegos artificiales</h4><div class="cost"><span class="price">$6,000</span><span class="extra">6 VIP</span></div><p>El cielo sobre la arena.</p></div></li>
+          <li class="moment" id="pkg-battle"><img src="img/battle.jpg" alt="Mujeres compitiendo en la arena, con la carpa llena" loading="lazy"><div class="t"><h4>Batalla de la Noche</h4><div class="cost"><span class="price">$5,000</span><span class="extra">5 VIP</span></div><p>El jalón de cuerda de mujeres.</p></div></li>
+          <li class="moment" id="pkg-heli"><img src="img/helicopter.jpg" alt="Un helicóptero en la grama del lugar" loading="lazy"><div class="t"><h4>Helicóptero</h4><div class="cost"><span class="price">En especie</span></div><p>Vuelos sobre el lago. Prioridad al patrocinador anterior.</p></div></li>
+          <li class="moment taken" id="pkg-bull"><img src="img/bull-h.jpg" alt="Un jinete sobre un toro saliendo del cajón" loading="lazy"><div class="t"><h4>Monta de toros</h4><div class="cost"><span class="price">Reservado</span></div><p>El evento principal.</p></div></li>
         </ul>
-        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
       </div>
 
       <div class="level">
-        <div class="level-head"><h3>4 · Aliado</h3><p>Participe con cualquier presupuesto</p></div>
+        <div class="level-head"><h3>Aliado</h3><p>Cualquier presupuesto</p></div>
         <div class="tiers">
-          <article class="tier" id="pkg-supporting"><h3>Aliado</h3><div class="price"><b>$3,000</b><span>10 cupos · 4 VIP</span></div><p>Logo en el banner de patrocinadores y en el sitio web, y agradecimiento en tarima y en X.</p></article>
-          <article class="tier" id="pkg-local"><h3>Aliado local</h3><div class="price"><b>$1,000</b><span>15 cupos · 2 VIP</span></div><p>Para negocios salvadoreños de los pueblos del lago y del mundo ganadero.</p></article>
-          <article class="tier" id="pkg-kind"><h3>Aliado en especie</h3><div class="price"><b>Su producto</b><span>Pases VIP según el valor</span></div><p>Comida, bebidas, transporte, ganado, sonido, luces o seguridad, con reconocimiento como proveedor oficial.</p></article>
+          <article class="tier" id="pkg-supporting"><h4>Aliado</h4><div class="cost"><span class="price">$3,000</span><span class="extra">4 VIP</span></div><p>Logo en el banner y en el sitio web, y agradecimiento en tarima y en X. 10 cupos.</p></article>
+          <article class="tier" id="pkg-local"><h4>Aliado local</h4><div class="cost"><span class="price">$1,000</span><span class="extra">2 VIP</span></div><p>Para negocios salvadoreños. 15 cupos.</p></article>
+          <article class="tier" id="pkg-kind"><h4>En especie</h4><div class="cost"><span class="price">Su producto</span></div><p>Comida, bebidas, transporte, sonido, seguridad. Pases VIP según el valor.</p></article>
         </div>
-        <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
-        <p class="note-every"><b>Todo patrocinador recibe</b> fotos y videos del día, un informe de resultados en febrero y prioridad para la tercera edición.</p>
+        <p class="all"><b>Todo patrocinador recibe</b> fotos y videos, un informe de resultados en febrero y prioridad para la tercera edición.</p>
       </div>
     </div>
   </section>
 
-  <section class="close" id="contact">
-    <div class="wrap grid">
+  <section class="blue" id="contact">
+    <div class="wrap end">
       <div>
-        <p class="eyebrow">Fechas clave</p>
-        <h2>Quien llega primero, escoge primero.</h2>
-        <ol class="steps">
-          <li class="key"><time>Antes del 19 de diciembre</time><span>Los patrocinadores de la primera edición escogen primero.</span></li>
-          <li class="key"><time>Antes del 27 de diciembre</time><span>Confirmación del patrocinador presentador y de los momentos.</span></li>
-          <li><time>Antes del 8 de enero</time><span>Entrega de logos para impresión.</span></li>
-          <li><time>Domingo 31 de enero</time><span>Renaissance Rodeo, puertas a las 2 p. m.</span></li>
-          <li><time>Febrero</time><span>Informe de resultados para cada patrocinador.</span></li>
+        <h2>Tres fechas</h2>
+        <ol class="dates">
+          <li><time>19 de diciembre</time><span>Hasta este día, los patrocinadores de la edición 1 escogen primero</span></li>
+          <li><time>27 de diciembre</time><span>Patrocinador presentador y momentos confirmados</span></li>
+          <li><time>8 de enero</time><span>Entrega de logos para impresión</span></li>
         </ol>
       </div>
-      <div class="from">
-        <div class="who"><img src="img/james.jpg" alt="James Syder con sombrero vaquero, señalando a la cámara"><div><b style="font-family:var(--label);font-size:1.25rem">James Syder</b><br><span class="small">Fundador de Renaissance Rodeo y Beef Back Better</span></div></div>
-        <p class="note">“Escoja el momento que va con su marca, y lo convertiremos en el que todos recuerden.”</p>
-        <p class="addr" id="addr">hello@renaissance.rodeo</p>
-        <div class="btns"><button class="copy-btn" id="copy" type="button">Copiar correo</button><a class="copy-btn" href="renaissance-rodeo-patrocinio.pdf" download>Descargar PDF</a></div><div class="print-qr print-only"><img src="img/qr-es.svg" alt="Código QR"><span class="small">Escanee para ver la página<br>con el video</span></div>
+      <div>
+        <h2>Hable con James</h2>
+        <div class="who"><img src="img/james.jpg" alt="James Syder con sombrero vaquero, señalando a la cámara"><div><b>James Syder</b><span>Fundador de Renaissance Rodeo y Beef Back Better</span></div></div>
+        <p class="addr"><a id="addr" href="mailto:hello@renaissance.rodeo">hello@renaissance.rodeo</a></p>
+        <div class="btns"><button class="copy-btn" id="copy" type="button">Copiar correo</button><a class="copy-btn" href="renaissance-rodeo-patrocinio.pdf" download>Descargar PDF</a></div><div class="print-qr print-only"><img src="img/qr-es.svg" alt="Código QR"><span>Escanee para ver la página<br>con el video</span></div>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <div class="foot-top"><img class="foot-logo" src="img/rodeo-logo.png" alt="Renaissance Rodeo"><p class="foot-tag">Patrocinio 2027 · Precios preliminares</p></div>
-    <p class="foot-links"><a href="mailto:hello@renaissance.rodeo">hello@renaissance.rodeo</a><a href="https://renaissance.rodeo">renaissance.rodeo</a><a href="https://x.com/rodeo_sv">X · @rodeo_sv</a><a href="https://instagram.com/rodeo_sv">Instagram · @rodeo_sv</a></p>
-    <p class="foot-credits">Fotos y video de dron de la primera edición por el equipo de Renaissance Rodeo, Pedro y Dylan. Música del video: "No Frills Cumbia" de Kevin MacLeod (incompetech.com), con licencia <a href="https://creativecommons.org/licenses/by/4.0/" style="color:inherit">CC BY 4.0</a>. Los paquetes y precios son preliminares y pueden cambiar.</p>
-  </div>
+  <div class="wrap"><div class="in">
+    <p class="links"><a href="https://renaissance.rodeo">renaissance.rodeo</a><a href="https://x.com/rodeo_sv">X</a><a href="https://instagram.com/rodeo_sv">Instagram</a></p>
+    <p>Los paquetes y precios son preliminares y pueden cambiar. Fotos del equipo de Renaissance Rodeo, Pedro y Dylan. Música: "No Frills Cumbia" de Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  </div></div>
 </footer>
 
-<a class="talk" id="talk" href="#contact">Hablemos</a>
+<a class="btn talk" id="talk" href="#contact">Hablemos</a>
 
 <script src="sponsors-es.js"></script>
 </body>
