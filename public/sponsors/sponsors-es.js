@@ -64,11 +64,10 @@
         caption: 'Idea en 3D de su puesto',
         points: [
           ['Su propio puesto', 'En el mercado, junto a los sombreros y botas y a The Bitcoin Hardware Store. La gente compra un sombrero al lado y lo lleva a marcar al de ustedes. Ustedes venden sus productos y se quedan con sus ventas.'],
-          ['Marcado en vivo', 'La gente trae sus sombreros, botas y cinchos, y ustedes los marcan en el mostrador, a la vista de todos. Los sombreros de paja llevan un parche de cuero marcado.'],
-          ['El sombrero VIP', 'Cada entrada VIP incluye el sombrero vaquero de paja de la edición. Ustedes hacen un hierro especial «Renaissance Rodeo 2027» y marcan con él parches de cuero. A los VIP que quieran, se lo ponen gratis en el sombrero, en el puesto de ustedes.']
+          ['Marcado en vivo', 'La gente trae sus sombreros, botas y cinchos, y ustedes los marcan en el mostrador, a la vista de todos. Los sombreros de paja llevan un parche de cuero marcado.']
         ],
-        pkg: { name: 'La estación de marcado', price: '$5,000', extra: '6 pases VIP', gets: ['El único puesto de marcado del rodeo', 'Un parche de cuero gratis para el sombrero de los VIP, en su puesto', 'Su nombre anunciado en vivo', 'Clips para sus canales', 'Su logo en el banner y en el sitio web', 'Agradecimiento en tarima y en X'] },
-        dates: [['Este mes', 'Dígannos si les gusta la idea, para que haya tiempo de hacer el hierro'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'Hierro y productos en camino, con tiempo para la aduana']]
+        pkg: { name: 'La estación de marcado', price: '$5,000', extra: '6 pases VIP', gets: ['El único puesto de marcado del rodeo', 'Su nombre anunciado en vivo', 'Clips para sus canales', 'Su logo en el banner y en el sitio web', 'Agradecimiento en tarima y en X'] },
+        dates: [['Este mes', 'Dígannos si les gusta la idea, para que haya tiempo de prepararlo'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'Sus hierros y productos en camino, con tiempo para la aduana']]
       } },
     uglycash:   { name: 'Ugly Cash', pick: 'supporting', why: 'Sus clientes son las familias salvadoreñas en las gradas. Estén con ellas en el banner de aliados, el sitio y el escenario.' },
   };

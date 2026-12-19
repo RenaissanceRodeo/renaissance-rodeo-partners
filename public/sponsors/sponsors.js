@@ -64,11 +64,10 @@
         caption: '3D idea of your stall',
         points: [
           ['Your own stall', 'In the market, next to the hats and boots and The Bitcoin Hardware Store. Buy a hat next door, get it branded at yours. You sell your products and keep your sales.'],
-          ['Branding, live', 'People bring their own hats, boots and belts, and you brand them at the counter while everyone watches. Straw hats get a branded leather patch.'],
-          ['The VIP hat', 'Every VIP ticket includes the edition\'s straw cowboy hat. You make one special “Renaissance Rodeo 2027” iron and brand leather patches with it. VIPs who want one get it put on their hat for free, at your stall.']
+          ['Branding, live', 'People bring their own hats, boots and belts, and you brand them at the counter while everyone watches. Straw hats get a branded leather patch.']
         ],
-        pkg: { name: 'The Branding Station', price: '$5,000', extra: '6 VIP passes', gets: ['The only branding stall at the rodeo', 'A free leather hat patch for VIPs, at your stall', 'Your name announced live', 'Clips for your channels', 'Your logo on the banner and the site', 'A thank-you on stage and on X'] },
-        dates: [['This month', 'Tell us if you like the idea, so there is time to make the iron'], ['8 January', 'Your logo in for print'], ['Mid-January', 'Iron and products on their way, with time for customs']]
+        pkg: { name: 'The Branding Station', price: '$5,000', extra: '6 VIP passes', gets: ['The only branding stall at the rodeo', 'Your name announced live', 'Clips for your channels', 'Your logo on the banner and the site', 'A thank-you on stage and on X'] },
+        dates: [['This month', 'Tell us if you like the idea, so there is time to prepare'], ['8 January', 'Your logo in for print'], ['Mid-January', 'Your irons and products on their way, with time for customs']]
       } },
     uglycash:   { name: 'Ugly Cash', pick: 'supporting', why: 'Your customers are the Salvadoran families in the stands. Be with them on the partner banner, the site and the stage.' },
   };
