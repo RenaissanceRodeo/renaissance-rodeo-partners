@@ -3,6 +3,29 @@
   var P = {
     fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 3 500 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
   };
+  // A longer idea for one company: its own headline, pictures, points and dates. Only called for a version that has one.
+  function showIdea(d) {
+    var el = function (tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+    document.querySelector('.hero h1').textContent = d.top;
+    var eye = document.getElementById('for-eyebrow'); eye.textContent = d.eyebrow; eye.style.cssText = 'display:block;font-family:var(--label);font-weight:700;color:var(--red)';
+    document.getElementById('for-link').textContent = d.link;
+    var box = document.getElementById('for'), sec = el('section', '', 'idea'), wrap = el('div', '', 'wrap');
+    box.style.borderBottom = '0';
+    var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
+    d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
+    d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
+    var k = d.pkg, card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
+    card.id = 'idea-pkg'; head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+    k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
+    card.appendChild(head); card.appendChild(gets);
+    [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
+    // This package is the suggestion, so no card in the menu is marked
+    var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
+    document.getElementById('for-link').href = '#idea-pkg';
+    sec.appendChild(wrap); box.parentNode.insertBefore(sec, box.nextSibling);
+    var ol = document.querySelector('.dates'); ol.textContent = '';
+    d.dates.forEach(function (t) { var li = el('li'); li.appendChild(el('time', t[0])); li.appendChild(el('span', t[1])); ol.appendChild(li); });
+  }
   var lang = document.getElementById('lang');
   if (lang && location.search) lang.href += location.search;
   var key = (new URLSearchParams(location.search).get('for') || '').toLowerCase();
@@ -25,6 +48,7 @@
       var row = card.parentNode;
       if (row && /\b(tiers|moments)\b/.test(row.className)) row.insertBefore(card, row.firstElementChild);
     }
+    if (p.idea) showIdea(p.idea);
     document.title = 'Спонсорство Renaissance Rodeo · ' + p.name;
   }
   var v = document.getElementById('reel');

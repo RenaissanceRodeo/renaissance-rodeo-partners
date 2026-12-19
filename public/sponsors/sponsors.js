@@ -57,8 +57,44 @@
     sazmining:  { name: 'Sazmining', pick: 'supporting', title: 'Thank you, Sazmining.', why: 'You backed the first rodeo. Edition 1 partners choose before anyone else, until 19 December: stay on as a Supporting partner, or take one of the named moments while they are open. This time the Plan ₿ Forum crowd is in the stands too.' },
     braiins:    { name: 'Braiins', pick: 'battle', why: 'A tug-of-war is proof of work. Put your name on the loudest moment of edition 1: "The Battle of the Night, proof of work by Braiins". The winning team goes home with Braiins Mini Miners, and you show them at the Bitcoin corner to the Plan ₿ Forum crowd and Salvadoran families.' },
     amityage:   { name: 'AmityAge', pick: 'supporting', why: 'You want to teach 100 million people about Bitcoin by 2030. Come and teach a rodeo. As a Supporting partner, you run the Bitcoin corner with your educators: "Your first bitcoin payment, with AmityAge", where Salvadoran families get help with a wallet and pay for something real, with the Plan ₿ Forum crowd around them.' },
+    bitbrand:   { name: 'BitBrand', pick: 'supporting', title: 'The Branding Station', why: 'Hats, boots and belts, branded with Bitcoin by BitBrand. Live, at Lake Ilopango, the day after Plan ₿ Forum.',
+      idea: {
+        top: 'Leave your mark on the rodeo', eyebrow: 'Our idea for you, BitBrand', link: 'See the package',
+        shots: [['img/ideas/bitbrand-stall-v1.jpg', 'A market stall with the BitBrand name on it'], ['img/ideas/bitbrand-hat-v1.jpg', 'A cowboy hat being branded at the counter']],
+        caption: '3D idea of your stall',
+        points: [
+          ['Your own stall', 'In the market, next to the hats and boots and The Bitcoin Hardware Store. Buy a hat next door, get it branded at yours. You sell your products and keep your sales.'],
+          ['Branding, live', 'People bring their own hats, boots and belts, and you brand them at the counter while everyone watches. Straw hats get a branded leather patch.'],
+          ['The VIP hat', 'Every VIP ticket includes the edition\'s straw cowboy hat. You make one special “Renaissance Rodeo 2027” iron and brand leather patches with it. VIPs who want one get it put on their hat for free, at your stall.']
+        ],
+        pkg: { name: 'The Branding Station', price: '$5,000', extra: '6 VIP passes', gets: ['The only branding stall at the rodeo', 'A free leather hat patch for VIPs, at your stall', 'Your name announced live', 'Clips for your channels', 'Your logo on the banner and the site', 'A thank-you on stage and on X'] },
+        dates: [['This month', 'Tell us if you like the idea, so there is time to make the iron'], ['8 January', 'Your logo in for print'], ['Mid-January', 'Iron and products on their way, with time for customs']]
+      } },
     uglycash:   { name: 'Ugly Cash', pick: 'supporting', why: 'Your customers are the Salvadoran families in the stands. Be with them on the partner banner, the site and the stage.' },
   };
+  // A longer idea for one company: its own headline, pictures, points and dates. Only called for a version that has one.
+  function showIdea(d) {
+    var el = function (tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+    document.querySelector('.hero h1').textContent = d.top;
+    var eye = document.getElementById('for-eyebrow'); eye.textContent = d.eyebrow; eye.style.cssText = 'display:block;font-family:var(--label);font-weight:700;color:var(--red)';
+    document.getElementById('for-link').textContent = d.link;
+    var box = document.getElementById('for'), sec = el('section', '', 'idea'), wrap = el('div', '', 'wrap');
+    box.style.borderBottom = '0';
+    var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
+    d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
+    d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
+    var k = d.pkg, card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
+    card.id = 'idea-pkg'; head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+    k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
+    card.appendChild(head); card.appendChild(gets);
+    [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
+    // This package is the suggestion, so no card in the menu is marked
+    var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
+    document.getElementById('for-link').href = '#idea-pkg';
+    sec.appendChild(wrap); box.parentNode.insertBefore(sec, box.nextSibling);
+    var ol = document.querySelector('.dates'); ol.textContent = '';
+    d.dates.forEach(function (t) { var li = el('li'); li.appendChild(el('time', t[0])); li.appendChild(el('span', t[1])); ol.appendChild(li); });
+  }
   var lang = document.getElementById('lang');
   if (lang && location.search) lang.href += location.search;
   var key = (new URLSearchParams(location.search).get('for') || '').toLowerCase();
@@ -81,6 +117,7 @@
       var row = card.parentNode;
       if (row && /\b(tiers|moments)\b/.test(row.className)) row.insertBefore(card, row.firstElementChild);
     }
+    if (p.idea) showIdea(p.idea);
     document.title = 'Sponsor the Rodeo · ' + p.name;
   }
   var v = document.getElementById('reel');

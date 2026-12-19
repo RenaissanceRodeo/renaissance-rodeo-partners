@@ -187,6 +187,20 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 }
 .cost .extra { display: block; margin-top: 2px; }
 
+/* A personal idea (only on a ?for= version that has one; built by sponsors.js) */
+.idea { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: 8px clamp(36px, 5vw, 60px); }
+.idea-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.idea-shots img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--line); }
+.idea-shots figcaption { margin-top: 6px; color: var(--muted); font-size: .92rem; }
+.idea-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 32px; margin-top: 30px; }
+.idea-list h3 { font-size: 1.3rem; }
+.idea-list p { margin-top: 5px; color: var(--muted); }
+.idea-pkg { margin-top: 34px; padding: clamp(20px, 3vw, 32px); background: var(--navy); color: #fff; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 18px 40px; align-items: center; scroll-margin-top: 24px; }
+.idea-pkg h3 { font-size: 1.45rem; }
+.idea-pkg .price { display: block; margin-top: 8px; font-size: clamp(1.9rem, 4vw, 2.6rem); color: var(--gold); }
+.idea-pkg .extra { color: var(--soft); font-size: 1.1rem; margin-top: 6px; }
+@media screen and (max-width: 760px) { .idea-shots, .idea-list, .idea-pkg { grid-template-columns: minmax(0, 1fr); } .idea-list { gap: 18px; margin-top: 24px; } }
+
 .print-only { display: none !important; }
 @media print {
   .lede { max-width: 76ch; }
