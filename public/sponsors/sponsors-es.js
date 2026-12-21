@@ -20,8 +20,6 @@
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan en el rodeo', why: 'La Frontier es la pickup que manejan los ganaderos de las gradas. Pónganla frente a 2,500 personas en un rodeo salvadoreño en el Lago de Ilopango, con su nombre en los premios.',
       idea: {
         top: 'Lleguen al rodeo con Nissan', eyebrow: 'Nuestra idea para ustedes, Grupo Q', link: 'Ver las tres opciones',
-        shots: [['img/bull-night.jpg', 'Un jinete de toro bajo las luces en la primera edición'], ['img/battle-v6.jpg', 'La Batalla de la Noche en la primera edición, con el público lleno detrás de la cerca']],
-        caption: 'Primera edición, 13 de noviembre de 2026',
         points: [
           ['Su Frontier donde todos entran', 'Cada visitante pasa por la entrada. Sus pickups están ahí todo el día, y con la opción mayor otra más junto al corral, al lado de los toros.'],
           ['Su nombre en los premios', 'Los jinetes compiten por premios. Pongan su nombre en uno, y su equipo lo entrega en la arena, frente a las gradas.'],
@@ -96,7 +94,8 @@
     var box = document.getElementById('for'), sec = el('section', '', 'idea'), wrap = el('div', '', 'wrap');
     box.style.borderBottom = '0';
     var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
-    d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
+    // Pictures are optional
+    (d.shots || []).forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
     d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
     var makeCard = function (k) {
       var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
@@ -109,7 +108,7 @@
     if (d.pkgs) { card = el('div', '', 'idea-tiers'); d.pkgs.forEach(function (k) { card.appendChild(makeCard(k)); }); }
     else card = makeCard(d.pkg);
     card.id = 'idea-pkg';
-    [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
+    [d.shots ? shots : null, list, card].forEach(function (e) { if (e) wrap.appendChild(e); });
     // This package is the suggestion, so no card in the menu is marked
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
     document.getElementById('for-link').href = '#idea-pkg';

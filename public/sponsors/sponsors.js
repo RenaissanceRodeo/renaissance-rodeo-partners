@@ -20,8 +20,6 @@
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan at the rodeo', why: 'The Frontier is the pickup the ranchers in the stands drive. Put it in front of 2,500 people at a Salvadoran rodeo on Lake Ilopango, with your name on the prizes.',
       idea: {
         top: 'Ride in with Nissan', eyebrow: 'Our idea for you, Grupo Q', link: 'See the three options',
-        shots: [['img/bull-night.jpg', 'A bull rider under the lights at edition 1'], ['img/battle-v6.jpg', 'The Battle of the Night at edition 1, the crowd packed behind the fence']],
-        caption: 'Edition 1, 13 November 2026',
         points: [
           ['Your Frontier where everyone walks in', 'Every guest passes the gate. Your trucks stand there all day, and with the top option one more stands by the corral, next to the bulls.'],
           ['Your name on the prizes', 'The riders compete for prizes. Put your name on one, and your team hands it over in the arena, in front of the stands.'],
@@ -96,7 +94,8 @@
     var box = document.getElementById('for'), sec = el('section', '', 'idea'), wrap = el('div', '', 'wrap');
     box.style.borderBottom = '0';
     var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
-    d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
+    // Pictures are optional
+    (d.shots || []).forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
     d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
     var makeCard = function (k) {
       var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
@@ -109,7 +108,7 @@
     if (d.pkgs) { card = el('div', '', 'idea-tiers'); d.pkgs.forEach(function (k) { card.appendChild(makeCard(k)); }); }
     else card = makeCard(d.pkg);
     card.id = 'idea-pkg';
-    [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
+    [d.shots ? shots : null, list, card].forEach(function (e) { if (e) wrap.appendChild(e); });
     // This package is the suggestion, so no card in the menu is marked
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
     document.getElementById('for-link').href = '#idea-pkg';
