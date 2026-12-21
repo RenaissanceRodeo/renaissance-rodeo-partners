@@ -14,10 +14,17 @@
     var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
     d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
     d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
-    var k = d.pkg, card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
-    card.id = 'idea-pkg'; head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
-    k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
-    card.appendChild(head); card.appendChild(gets);
+    var makeCard = function (k) {
+      var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
+      head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
+      card.appendChild(head); card.appendChild(gets); return card;
+    };
+    // One package (pkg), or a few side by side (pkgs); the link at the top goes to the first
+    var card;
+    if (d.pkgs) { card = el('div', '', 'idea-tiers'); d.pkgs.forEach(function (k) { card.appendChild(makeCard(k)); }); }
+    else card = makeCard(d.pkg);
+    card.id = 'idea-pkg';
     [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
     // This package is the suggestion, so no card in the menu is marked
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');

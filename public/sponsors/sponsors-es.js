@@ -17,7 +17,23 @@
     fertica:    { name: 'Grupo FERTICA', pick: 'supporting', why: 'Los agricultores y ganaderos que ustedes atienden, en una sola arena y con visitantes internacionales. Súmense como patrocinador de apoyo: su logo en el banner, un agradecimiento en tarima y pases VIP para sus clientes.' },
     agrosania:  { name: 'Agrosania', pick: 'local', why: 'Una empresa agroindustrial familiar salvadoreña en una fiesta del campo. Súmense como patrocinador local, o en especie con su cerdo para la parrilla o su café para la carpa VIP.' },
     excel:      { name: 'Excel (Toyota and Mitsubishi)', pick: 'vehicle', why: 'La Hilux y la L200 son las pickups que maneja el mundo ganadero. Sea el vehículo oficial frente a 2,500 personas, ganaderos y el público del Plan ₿ Forum: sus pickups en exhibición en la entrada y su marca en todo el rodeo.' },
-    grupoq:     { name: 'Grupo Q (Isuzu)', pick: 'vehicle', why: 'La D-Max trabaja en las fincas de donde vienen estas familias. Sea el vehículo oficial frente a 2,500 personas: sus pickups en exhibición en la entrada y su marca en todo el rodeo.' },
+    grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan en el rodeo', why: 'La Frontier es la pickup que manejan los ganaderos de las gradas. Pónganla frente a 2,500 personas en un rodeo salvadoreño en el Lago de Ilopango, con su nombre en los premios.',
+      idea: {
+        top: 'Lleguen al rodeo con Nissan', eyebrow: 'Nuestra idea para ustedes, Grupo Q', link: 'Ver las tres opciones',
+        shots: [['img/bull-night.jpg', 'Un jinete de toro bajo las luces en la primera edición'], ['img/battle-v6.jpg', 'La Batalla de la Noche en la primera edición, con el público lleno detrás de la cerca']],
+        caption: 'Primera edición, 13 de noviembre de 2026',
+        points: [
+          ['Su Frontier donde todos entran', 'Cada visitante pasa por la entrada. Sus pickups están ahí todo el día, y con la opción mayor otra más junto al corral, al lado de los toros.'],
+          ['Su nombre en los premios', 'Los jinetes compiten por premios. Pongan su nombre en uno, y su equipo lo entrega en la arena, frente a las gradas.'],
+          ['Con los VIP', 'Traigan a sus mejores clientes como invitados VIP, con un espacio propio en la zona VIP y sombreros o pañuelos con su logo.']
+        ],
+        pkgs: [
+          { name: 'Vehículo oficial', price: '$15,000', extra: '10 pases VIP', gets: ['La única marca de vehículos del rodeo', 'Su Frontier en exhibición en la entrada y junto al corral', 'Su nombre en el premio principal de monta de toros', 'Un espacio propio en la zona VIP', 'Sombreros o pañuelos con su logo', 'Su logo en el arco de entrada, el banner de la arena y el sitio', 'Su nombre en boca del animador toda la noche'] },
+          { name: 'Aliado de premios', price: '$10,000', extra: '6 pases VIP', gets: ['Su Frontier en exhibición en la entrada', 'Su nombre en el premio de un concurso, como la Batalla de la Noche', 'Su logo en el banner de la arena y el sitio', 'Varias menciones del animador'] },
+          { name: 'Aliado de entrada', price: '$5,000', extra: '4 pases VIP', gets: ['Su Frontier en exhibición en la entrada', 'Su logo en el banner de aliados y el sitio', 'Un agradecimiento en el escenario'] }
+        ],
+        dates: [['Este mes', 'Dígannos qué opción les gusta, para que haya tiempo de prepararlo'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'Dónde van las pickups y qué premio lleva su nombre']]
+      } },
     laconstancia:{ name: 'La Constancia (Pilsener)', pick: 'beer', why: 'Pilsener y cumbia, en un rodeo salvadoreño, con 2,500 personas desde las 2 de la tarde hasta la noche. Sea la cerveza oficial: la única en cada bar y en la carpa VIP.' },
     bancoagricola:{ name: 'Banco Agrícola', pick: 'bank', why: 'El banco de los agricultores y ganaderos salvadoreños, en el rodeo del país, frente al público internacional del Plan ₿ Forum. Sea el banco oficial: su marca en las entradas y en las cajas.' },
     cuscatlan:  { name: 'Banco Cuscatlán', pick: 'bank', why: '2,500 personas de dos mundos en una arena: familias salvadoreñas y el público bitcoiner internacional del Plan ₿ Forum. Sea el banco oficial: su marca en las entradas y en las cajas.' },
@@ -82,10 +98,17 @@
     var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
     d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
     d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
-    var k = d.pkg, card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
-    card.id = 'idea-pkg'; head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
-    k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
-    card.appendChild(head); card.appendChild(gets);
+    var makeCard = function (k) {
+      var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
+      head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
+      card.appendChild(head); card.appendChild(gets); return card;
+    };
+    // One package (pkg), or a few side by side (pkgs); the link at the top goes to the first
+    var card;
+    if (d.pkgs) { card = el('div', '', 'idea-tiers'); d.pkgs.forEach(function (k) { card.appendChild(makeCard(k)); }); }
+    else card = makeCard(d.pkg);
+    card.id = 'idea-pkg';
     [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
     // This package is the suggestion, so no card in the menu is marked
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');

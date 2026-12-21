@@ -17,7 +17,23 @@
     fertica:    { name: 'Grupo FERTICA', pick: 'supporting', why: 'The farmers and ranchers you serve, in one arena, with international guests watching. Join as a supporting partner: your logo on the partner banner, a thank-you on stage, and VIP passes for your clients.' },
     agrosania:  { name: 'Agrosania', pick: 'local', why: 'A Salvadoran family agribusiness at a celebration of the countryside. Join as a local partner, or in kind with your pork for the grill or coffee for the VIP tent.' },
     excel:      { name: 'Excel (Toyota and Mitsubishi)', pick: 'vehicle', why: 'Hilux and L200 are the pickups the cattle trade drives. Be the official vehicle in front of 2,500 people, ranchers and the Plan ₿ Forum crowd: your trucks on show at the gate, and your brand across the rodeo.' },
-    grupoq:     { name: 'Grupo Q (Isuzu)', pick: 'vehicle', why: 'The D-Max works the ranches these families come from. Be the official vehicle in front of 2,500 people: your pickups on show at the gate, and your brand across the rodeo.' },
+    grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan at the rodeo', why: 'The Frontier is the pickup the ranchers in the stands drive. Put it in front of 2,500 people at a Salvadoran rodeo on Lake Ilopango, with your name on the prizes.',
+      idea: {
+        top: 'Ride in with Nissan', eyebrow: 'Our idea for you, Grupo Q', link: 'See the three options',
+        shots: [['img/bull-night.jpg', 'A bull rider under the lights at edition 1'], ['img/battle-v6.jpg', 'The Battle of the Night at edition 1, the crowd packed behind the fence']],
+        caption: 'Edition 1, 13 November 2026',
+        points: [
+          ['Your Frontier where everyone walks in', 'Every guest passes the gate. Your trucks stand there all day, and with the top option one more stands by the corral, next to the bulls.'],
+          ['Your name on the prizes', 'The riders compete for prizes. Put your name on one, and your team hands it over in the arena, in front of the stands.'],
+          ['With the VIPs', 'Bring your best customers as VIP guests, with a place of your own in the VIP area and hats or bandanas with your logo.']
+        ],
+        pkgs: [
+          { name: 'Official vehicle', price: '$15,000', extra: '10 VIP passes', gets: ['The only car brand at the rodeo', 'Your Frontier on show at the gate and by the corral', 'Your name on the main bull riding prize', 'A place of your own in the VIP area', 'Hats or bandanas with your logo', 'Your logo on the gate arch, the arena banner and the site', 'Your name from the MC all night'] },
+          { name: 'Prize partner', price: '$10,000', extra: '6 VIP passes', gets: ['Your Frontier on show at the gate', 'Your name on one contest prize, like the Battle of the Night', 'Your logo on the arena banner and the site', 'Several mentions from the MC'] },
+          { name: 'Gate partner', price: '$5,000', extra: '4 VIP passes', gets: ['Your Frontier on show at the gate', 'Your logo on the partner banner and the site', 'A thank-you on stage'] }
+        ],
+        dates: [['This month', 'Tell us which option you like, so there is time to prepare'], ['8 January', 'Your logo in for print'], ['Mid-January', 'Where the trucks stand and which prize carries your name']]
+      } },
     laconstancia:{ name: 'La Constancia (Pilsener)', pick: 'beer', why: 'Pilsener and cumbia, at a Salvadoran rodeo, with 2,500 people from 2 PM into the night. Be the official beer: the only one at every bar and in the VIP tent.' },
     bancoagricola:{ name: 'Banco Agrícola', pick: 'bank', why: 'The bank of Salvadoran farmers and ranchers, at the country\'s rodeo, in front of the Plan ₿ Forum\'s international crowd. Be the official bank: your brand on the tickets and the tills.' },
     cuscatlan:  { name: 'Banco Cuscatlán', pick: 'bank', why: '2,500 people from two worlds in one arena: Salvadoran families and the international Bitcoin crowd from Plan ₿ Forum. Be the official bank: your brand on the tickets and the tills.' },
@@ -82,10 +98,17 @@
     var shots = el('div', '', 'idea-shots'), list = el('div', '', 'idea-list');
     d.shots.forEach(function (s) { var f = el('figure'), im = new Image(); im.src = s[0]; im.alt = s[1]; f.appendChild(im); f.appendChild(el('figcaption', d.caption)); shots.appendChild(f); });
     d.points.forEach(function (t) { var i = el('div'); i.appendChild(el('h3', t[0])); i.appendChild(el('p', t[1])); list.appendChild(i); });
-    var k = d.pkg, card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
-    card.id = 'idea-pkg'; head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
-    k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
-    card.appendChild(head); card.appendChild(gets);
+    var makeCard = function (k) {
+      var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
+      head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
+      card.appendChild(head); card.appendChild(gets); return card;
+    };
+    // One package (pkg), or a few side by side (pkgs); the link at the top goes to the first
+    var card;
+    if (d.pkgs) { card = el('div', '', 'idea-tiers'); d.pkgs.forEach(function (k) { card.appendChild(makeCard(k)); }); }
+    else card = makeCard(d.pkg);
+    card.id = 'idea-pkg';
     [shots, list, card].forEach(function (e) { wrap.appendChild(e); });
     // This package is the suggestion, so no card in the menu is marked
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
