@@ -46,10 +46,8 @@ HTML = [
   '>Биткоинеры и скотоводы на одних трибунах<'),
  ('>The country is reborn. The rodeo never left.</b> Ranchers and families from around the lake, founders and investors from Plan ₿ Forum. Put your name on the night they meet.<',
   '>Страна возродилась. А родео никуда не уходило.</b> Скотоводы и семьи с берегов озера, основатели и инвесторы с Plan ₿ Forum. Пусть вечер их встречи носит и ваше имя.<'),
- ('<b>3,500</b><span>people expected<',
-  '<b>3\xa0500</b><span>гостей ожидается<'),
- ('<b>2,500</b><span>invited by Plan ₿ Forum<',
-  '<b>2\xa0500</b><span>приглашены Plan ₿ Forum<'),
+ ('<b>2,500</b><span>people expected<',
+  '<b>2\xa0500</b><span>гостей ожидается<'),
  ('>came to edition 1<',
   '>пришли на первый выпуск<'),
  ('>The first one was packed<',
@@ -94,8 +92,8 @@ HTML = [
   '>Без конкурентов, ваш продукт на площадке, логотип на входе и на сайте, 10 VIP-пропусков.<'),
  ('<h4>Vehicle<',
   '<h4>Автомобиль<'),
- ('>At the gate, in the arena and leading the parade.<',
-  '>На входе, на арене и во главе парада.<'),
+ ('>Your trucks on show at the gate, and your brand across the rodeo.<',
+  '>Ваши пикапы на входе и ваш бренд по всему родео.<'),
  ('<h4>Beer<',
   '<h4>Пиво<'),
  ('>+ product<',
@@ -255,7 +253,7 @@ JS = [
 ]
 
 P = """  var P = {
-    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 3 500 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
+    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 2 500 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
   };"""
 
 def apply(s, pairs, what):
