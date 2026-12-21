@@ -25,10 +25,10 @@
         points: [
           ['Su Frontier donde todos entran', 'Cada visitante pasa por la entrada. Sus pickups están ahí todo el día, y con la opción mayor otra más junto al corral, al lado de los toros.'],
           ['Su nombre en los premios', 'Los jinetes compiten por premios. Pongan su nombre en uno, y su equipo lo entrega en la arena, frente a las gradas.'],
-          ['Con los VIP', 'Traigan a sus mejores clientes como invitados VIP, con un espacio propio en la zona VIP y sombreros o pañuelos con su logo.']
+          ['Su propio palco en las gradas', 'Traigan a sus mejores clientes como invitados VIP y vean el rodeo desde su propio palco de patrocinador en las gradas, con sombreros o pañuelos con su logo.']
         ],
         pkgs: [
-          { name: 'Vehículo oficial', price: '$15,000', extra: '10 pases VIP', gets: ['La única marca de vehículos del rodeo', 'Su Frontier en exhibición en la entrada y junto al corral', 'Su nombre en el premio principal de monta de toros', 'Un espacio propio en la zona VIP', 'Sombreros o pañuelos con su logo', 'Su logo en el arco de entrada, el banner de la arena y el sitio', 'Su nombre en boca del animador toda la noche'] },
+          { name: 'Vehículo oficial', price: '$15,000', extra: '10 pases VIP', gets: ['La única marca de vehículos del rodeo', 'Su Frontier en exhibición en la entrada y junto al corral', 'Su nombre en el premio principal de monta de toros', 'Su propio palco de patrocinador en las gradas', 'Sombreros o pañuelos con su logo', 'Su logo en el arco de entrada, el banner de la arena y el sitio', 'Su nombre en boca del animador toda la noche'] },
           { name: 'Aliado de premios', price: '$10,000', extra: '6 pases VIP', gets: ['Su Frontier en exhibición en la entrada', 'Su nombre en el premio de un concurso, como la Batalla de la Noche', 'Su logo en el banner de la arena y el sitio', 'Varias menciones del animador'] },
           { name: 'Aliado de entrada', price: '$5,000', extra: '4 pases VIP', gets: ['Su Frontier en exhibición en la entrada', 'Su logo en el banner de aliados y el sitio', 'Un agradecimiento en el escenario'] }
         ],

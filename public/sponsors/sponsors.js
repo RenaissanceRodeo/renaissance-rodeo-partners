@@ -25,10 +25,10 @@
         points: [
           ['Your Frontier where everyone walks in', 'Every guest passes the gate. Your trucks stand there all day, and with the top option one more stands by the corral, next to the bulls.'],
           ['Your name on the prizes', 'The riders compete for prizes. Put your name on one, and your team hands it over in the arena, in front of the stands.'],
-          ['With the VIPs', 'Bring your best customers as VIP guests, with a place of your own in the VIP area and hats or bandanas with your logo.']
+          ['Your own box in the stand', 'Bring your best customers as VIP guests and watch from your own sponsor box in the stand, with hats or bandanas with your logo.']
         ],
         pkgs: [
-          { name: 'Official vehicle', price: '$15,000', extra: '10 VIP passes', gets: ['The only car brand at the rodeo', 'Your Frontier on show at the gate and by the corral', 'Your name on the main bull riding prize', 'A place of your own in the VIP area', 'Hats or bandanas with your logo', 'Your logo on the gate arch, the arena banner and the site', 'Your name from the MC all night'] },
+          { name: 'Official vehicle', price: '$15,000', extra: '10 VIP passes', gets: ['The only car brand at the rodeo', 'Your Frontier on show at the gate and by the corral', 'Your name on the main bull riding prize', 'Your own sponsor box in the stand', 'Hats or bandanas with your logo', 'Your logo on the gate arch, the arena banner and the site', 'Your name from the MC all night'] },
           { name: 'Prize partner', price: '$10,000', extra: '6 VIP passes', gets: ['Your Frontier on show at the gate', 'Your name on one contest prize, like the Battle of the Night', 'Your logo on the arena banner and the site', 'Several mentions from the MC'] },
           { name: 'Gate partner', price: '$5,000', extra: '4 VIP passes', gets: ['Your Frontier on show at the gate', 'Your logo on the partner banner and the site', 'A thank-you on stage'] }
         ],
