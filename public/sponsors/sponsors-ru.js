@@ -18,6 +18,12 @@
     var makeCard = function (k) {
       var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
       head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      // With "gives", the card shows two lists: what they give and what they get
+      if (k.gives) {
+        var both = el('div', '', 'swap');
+        [['You give', k.gives], ['You get', k.gets]].forEach(function (s) { var side = el('div'), ul = el('ul', '', 'gets'); side.appendChild(el('h4', s[0])); s[1].forEach(function (t) { ul.appendChild(el('li', t)); }); side.appendChild(ul); both.appendChild(side); });
+        card.appendChild(head); card.appendChild(both); return card;
+      }
       k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
       card.appendChild(head); card.appendChild(gets); return card;
     };

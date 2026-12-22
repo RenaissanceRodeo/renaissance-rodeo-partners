@@ -31,17 +31,17 @@
     itzel:      { name: 'ITzel', pick: 'supporting', title: 'The lake is your home. Let the rodeo start there.', why: 'Founders and investors from Plan ₿ Forum come to the rodeo, and ITzel accepts Bitcoin. Let them see the lake from your land first.',
       idea: {
         top: 'The rodeo starts at ITzel', eyebrow: 'Our idea for you, Lori', link: 'See the idea',
-        shots: [['img/ideas/itzel-booths-v1.jpg', 'The ITzel and Pro Lago booths side by side in the market'], ['img/ideas/itzel-booth-v1.jpg', 'The ITzel booth with a model of the homes'], ['img/ideas/itzel-model-v1.jpg', 'The model of the homes and two chairs to sit and talk'], ['img/ideas/itzel-prolago-v1.jpg', 'The Pro Lago booth with a bottle barrier and young trees']],
+        shots: [['img/ideas/itzel-booths-v1.jpg', 'The ITzel and Pro Lago booths side by side in the market'], ['img/ideas/itzel-model-v1.jpg', 'The model of the homes and two chairs to sit and talk']],
         caption: '3D idea of your booth',
         points: [
-          ['Lunch at ITzel', 'Before the rodeo, our VIP guests have lunch on your land across the lake. They see the trees, the peninsula and the homes with their own eyes, with you as their host.'],
+          ['Lunch at ITzel', 'Before the rodeo, up to 200 of our VIP guests have lunch on your land across the lake. They see the trees, the peninsula and the homes with their own eyes, with you as their host.'],
           ['Across the lake by boat', 'After lunch, your boats carry them across Lake Ilopango to the rodeo, in daylight.'],
           ['Your ITzel booth in the market', 'A booth in the market with a model of the homes and two chairs, to sit down and talk with the people who stop by.'],
           ['Pro Lago beside you, as our guest', 'Right beside your booth, Pro Lago gets a booth from us as a gift. The rodeo lives on the lake, and we want to help look after it.'],
-          ['Everything a partner gets', 'Your logo on the banner and the site, a thank-you on stage and on X, VIP passes, photos and clips, a results report in February, and first call for edition 3.']
+          ['Everything a partner gets', 'Your logo on the banner and the site, a thank-you on stage and on X, 10 VIP passes, photos and clips, a results report in February, and first call for edition 3.']
         ],
-        pkg: { name: 'Lunch, boats and your booth', price: '$10,000', extra: 'Plus the lunch and the boats', gets: ['You host the VIP lunch at ITzel', 'Your boats bring the guests to the rodeo', 'Your ITzel booth in the market', 'Your logo on the banner and the site', 'A thank-you on stage and on X', 'VIP passes for your team', 'Photos, clips and a results report in February'] },
-        dates: [['This week', 'Tell us if you like the idea, so there is time to prepare'], ['8 January', 'Your logo in for print'], ['Mid-January', 'The lunch guest list, the dock and the landing time']]
+        pkg: { name: 'Lunch, boats and your booth', price: '$10,000', extra: 'Plus the lunch and the boats', gives: ['Lunch at ITzel for our VIP guests, up to 200', 'Your boats to bring them across the lake', '$10,000 towards the rodeo'], gets: ['Your ITzel booth in the market', 'Your logo on the banner and the site', 'A thank-you on stage and on X', '10 VIP passes for your team', 'Photos, clips and a results report in February'] },
+        dates: [['By 30 December', 'Tell us if you like the idea, so there is time to prepare'], ['8 January', 'Your logo in for print'], ['Mid-January', 'The lunch guest list, the dock and the landing time']]
       } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan at the rodeo', why: 'The Frontier is the pickup the ranchers in the stands drive. Put it in front of 2,500 people at a Salvadoran rodeo on Lake Ilopango, with your name on the prizes.',
       idea: {
@@ -126,6 +126,12 @@
     var makeCard = function (k) {
       var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
       head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      // With "gives", the card shows two lists: what they give and what they get
+      if (k.gives) {
+        var both = el('div', '', 'swap');
+        [['You give', k.gives], ['You get', k.gets]].forEach(function (s) { var side = el('div'), ul = el('ul', '', 'gets'); side.appendChild(el('h4', s[0])); s[1].forEach(function (t) { ul.appendChild(el('li', t)); }); side.appendChild(ul); both.appendChild(side); });
+        card.appendChild(head); card.appendChild(both); return card;
+      }
       k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
       card.appendChild(head); card.appendChild(gets); return card;
     };

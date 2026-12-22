@@ -31,17 +31,17 @@
     itzel:      { name: 'ITzel', pick: 'supporting', title: 'El lago es su casa. Que el rodeo empiece ahí.', why: 'Fundadores e inversionistas del Plan ₿ Forum vienen al rodeo, e ITzel acepta Bitcoin. Que vean el lago primero desde su tierra.',
       idea: {
         top: 'El rodeo empieza en ITzel', eyebrow: 'Nuestra idea para usted, Lori', link: 'Ver la idea',
-        shots: [['img/ideas/itzel-booths-v1.jpg', 'Los stands de ITzel y Pro Lago lado a lado en el mercado'], ['img/ideas/itzel-booth-v1.jpg', 'El stand de ITzel con una maqueta de las casas'], ['img/ideas/itzel-model-v1.jpg', 'La maqueta de las casas y dos sillas para conversar'], ['img/ideas/itzel-prolago-v1.jpg', 'El stand de Pro Lago con una barrera de botellas y arbolitos']],
+        shots: [['img/ideas/itzel-booths-v1.jpg', 'Los stands de ITzel y Pro Lago lado a lado en el mercado'], ['img/ideas/itzel-model-v1.jpg', 'La maqueta de las casas y dos sillas para conversar']],
         caption: 'Idea en 3D de su stand',
         points: [
-          ['Almuerzo en ITzel', 'Antes del rodeo, nuestros invitados VIP almuerzan en su tierra al otro lado del lago. Ven los árboles, la península y las casas con sus propios ojos, con usted como anfitriona.'],
+          ['Almuerzo en ITzel', 'Antes del rodeo, hasta 200 de nuestros invitados VIP almuerzan en su tierra al otro lado del lago. Ven los árboles, la península y las casas con sus propios ojos, con usted como anfitriona.'],
           ['Cruzar el lago en lancha', 'Después del almuerzo, sus lanchas los llevan por el Lago de Ilopango hasta el rodeo, con luz de día.'],
           ['Su stand de ITzel en el mercado', 'Un stand en el mercado con una maqueta de las casas y dos sillas, para sentarse a conversar con quienes se acerquen.'],
           ['Pro Lago a su lado, como invitado', 'Justo al lado de su stand, Pro Lago recibe un stand de nuestra parte, como regalo. El rodeo vive en el lago, y queremos ayudar a cuidarlo.'],
-          ['Todo lo que recibe un aliado', 'Su logo en el banner y el sitio, un agradecimiento en el escenario y en X, pases VIP, fotos y clips, un informe de resultados en febrero y primera opción para la edición 3.']
+          ['Todo lo que recibe un aliado', 'Su logo en el banner y el sitio, un agradecimiento en el escenario y en X, 10 pases VIP, fotos y clips, un informe de resultados en febrero y primera opción para la edición 3.']
         ],
-        pkg: { name: 'Almuerzo, lanchas y su stand', price: '$10,000', extra: 'Más el almuerzo y las lanchas', gets: ['Usted es anfitriona del almuerzo VIP en ITzel', 'Sus lanchas llevan a los invitados al rodeo', 'Su stand de ITzel en el mercado', 'Su logo en el banner y el sitio', 'Un agradecimiento en el escenario y en X', 'Pases VIP para su equipo', 'Fotos, clips y un informe de resultados en febrero'] },
-        dates: [['Esta semana', 'Díganos si le gusta la idea, para que haya tiempo de prepararlo'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'La lista de invitados del almuerzo, el muelle y la hora de llegada']]
+        pkg: { name: 'Almuerzo, lanchas y su stand', price: '$10,000', extra: 'Más el almuerzo y las lanchas', gives: ['Almuerzo en ITzel para nuestros invitados VIP, hasta 200', 'Sus lanchas para llevarlos al otro lado del lago', '$10,000 para el rodeo'], gets: ['Su stand de ITzel en el mercado', 'Su logo en el banner y el sitio', 'Un agradecimiento en el escenario y en X', '10 pases VIP para su equipo', 'Fotos, clips y un informe de resultados en febrero'] },
+        dates: [['Antes del 30 de diciembre', 'Díganos si le gusta la idea, para que haya tiempo de prepararlo'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'La lista de invitados del almuerzo, el muelle y la hora de llegada']]
       } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan en el rodeo', why: 'La Frontier es la pickup que manejan los ganaderos de las gradas. Pónganla frente a 2,500 personas en un rodeo salvadoreño en el Lago de Ilopango, con su nombre en los premios.',
       idea: {
@@ -126,6 +126,12 @@
     var makeCard = function (k) {
       var card = el('article', '', 'idea-pkg'), cost = el('div', '', 'cost'), gets = el('ul', '', 'gets'), head = el('div');
       head.appendChild(el('h3', k.name)); cost.appendChild(el('span', k.price, 'price')); cost.appendChild(el('span', k.extra, 'extra')); head.appendChild(cost);
+      // With "gives", the card shows two lists: what they give and what they get
+      if (k.gives) {
+        var both = el('div', '', 'swap');
+        [['Usted da', k.gives], ['Usted recibe', k.gets]].forEach(function (s) { var side = el('div'), ul = el('ul', '', 'gets'); side.appendChild(el('h4', s[0])); s[1].forEach(function (t) { ul.appendChild(el('li', t)); }); side.appendChild(ul); both.appendChild(side); });
+        card.appendChild(head); card.appendChild(both); return card;
+      }
       k.gets.forEach(function (t) { gets.appendChild(el('li', t)); });
       card.appendChild(head); card.appendChild(gets); return card;
     };
