@@ -19,6 +19,9 @@
     excel:      { name: 'Excel (Toyota and Mitsubishi)', pick: 'vehicle', why: 'La Hilux y la L200 son las pickups que maneja el mundo ganadero. Sea el vehículo oficial frente a 2,500 personas, ganaderos y el público del Plan ₿ Forum: sus pickups en exhibición en la entrada y su marca en todo el rodeo.' },
     toyota:     { name: 'Toyota', pick: 'presenting', title: 'Toyota en el rodeo', why: 'La Hilux es la pickup que maneja el mundo ganadero. Pongan su nombre en todo el rodeo: Renaissance Rodeo, presentado por Toyota, frente a 2,500 personas en el Lago de Ilopango.',
       idea: {
+        solo: true,
+        shots: [['img/ideas/toyota-lake-v1.jpg', 'El rodeo al atardecer en el Lago de Ilopango: la entrada, el mercado, la arena y lanchas en el lago']],
+        caption: 'Idea en 3D del rodeo en el Lago de Ilopango',
         top: 'Renaissance Rodeo, presentado por Toyota', eyebrow: 'Nuestra idea para ustedes, Toyota', link: 'Ver la oferta',
         points: [
           ['Su nombre en el rodeo', 'Renaissance Rodeo, presentado por Toyota: en las entradas, el arco de entrada, el banner de la arena, el sitio y cada publicación.'],
@@ -145,6 +148,8 @@
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
     document.getElementById('for-link').href = '#idea-pkg';
     sec.appendChild(wrap); box.parentNode.insertBefore(sec, box.nextSibling);
+    // solo: this company sees only its own offer, so the menu of other packages is hidden
+    if (d.solo) { var menu = document.getElementById('menu'); if (menu) menu.hidden = true; document.querySelectorAll('a[href="#menu"]').forEach(function (a) { a.href = '#idea-pkg'; }); }
     var ol = document.querySelector('.dates'); ol.textContent = '';
     d.dates.forEach(function (t) { var li = el('li'); li.appendChild(el('time', t[0])); li.appendChild(el('span', t[1])); ol.appendChild(li); });
   }

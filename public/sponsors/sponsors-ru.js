@@ -37,6 +37,8 @@
     var old = document.querySelector('.picked'); if (old) old.classList.remove('picked');
     document.getElementById('for-link').href = '#idea-pkg';
     sec.appendChild(wrap); box.parentNode.insertBefore(sec, box.nextSibling);
+    // solo: this company sees only its own offer, so the menu of other packages is hidden
+    if (d.solo) { var menu = document.getElementById('menu'); if (menu) menu.hidden = true; document.querySelectorAll('a[href="#menu"]').forEach(function (a) { a.href = '#idea-pkg'; }); }
     var ol = document.querySelector('.dates'); ol.textContent = '';
     d.dates.forEach(function (t) { var li = el('li'); li.appendChild(el('time', t[0])); li.appendChild(el('span', t[1])); ol.appendChild(li); });
   }
