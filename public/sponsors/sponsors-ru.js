@@ -1,7 +1,7 @@
 (function () {
   // Personal versions: ?for=<key> opens with a note and highlights the suggested package.
   var P = {
-    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 2 500 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
+    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 3 000 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
   };
   // A longer idea for one company: its own headline, pictures, points and dates. Only called for a version that has one.
   function showIdea(d) {

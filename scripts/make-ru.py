@@ -46,8 +46,8 @@ HTML = [
   '>Биткоинеры и скотоводы на одних трибунах<'),
  ('>The country is reborn. The rodeo never left.</b> Ranchers and families from around the lake, founders and investors from Plan ₿ Forum. Put your name on the night they meet.<',
   '>Страна возродилась. А родео никуда не уходило.</b> Скотоводы и семьи с берегов озера, основатели и инвесторы с Plan ₿ Forum. Пусть вечер их встречи носит и ваше имя.<'),
- ('<b>2,500</b><span>people expected<',
-  '<b>2\xa0500</b><span>гостей ожидается<'),
+ ('<b>3,000</b><span>tickets<',
+  '<b>3\xa0000</b><span>билетов<'),
  ('>came to edition 1<',
   '>пришли на первый выпуск<'),
  ('>The first one was packed<',
@@ -253,7 +253,7 @@ JS = [
 ]
 
 P = """  var P = {
-    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 2 500 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
+    fulgur:     { name: 'Fulgur Ventures', pick: 'fire', why: 'Вы поддерживаете компании, которые строят в Сальвадоре. Станьте спонсором Огненного круга — момента, который снимают все 3 000 гостей, — и пригласите основателей из вашего портфеля: 10 VIP-пропусков на вечер после Plan ₿ Forum.' }
   };"""
 
 def apply(s, pairs, what):
