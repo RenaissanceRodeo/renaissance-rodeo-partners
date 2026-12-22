@@ -28,6 +28,21 @@
         pkg: { name: 'Patrocinador presentador y vehículo oficial', price: '$30,000', extra: '30 pases VIP', gets: ['Renaissance Rodeo, presentado por Toyota', 'La única marca de vehículos del rodeo', 'Su Hilux en exhibición en la entrada y junto al corral', 'Su nombre en el premio principal de monta de toros', 'Su propio palco de patrocinador en las gradas', 'Su logo desde las entradas hasta el escenario', 'Un momento en el micrófono de la arena', 'Primera opción para la edición 3'] },
         dates: [['Este mes', 'Dígannos si están dentro, para que haya tiempo de prepararlo'], ['8 de enero', 'Último día para confirmar, y su logo listo para imprenta. Solo una marca de vehículos puede ser el vehículo oficial.'], ['Mediados de enero', 'Dónde van las pickups y el premio con su nombre']]
       } },
+    itzel:      { name: 'ITzel', pick: 'supporting', title: 'El lago es su casa. Que el rodeo empiece ahí.', why: 'Fundadores e inversionistas del Plan ₿ Forum vienen al rodeo, e ITzel acepta Bitcoin. Que vean el lago primero desde su tierra.',
+      idea: {
+        top: 'El rodeo empieza en ITzel', eyebrow: 'Nuestra idea para usted, Lori', link: 'Ver la idea',
+        shots: [['img/ideas/itzel-booths-v1.jpg', 'Los stands de ITzel y Pro Lago lado a lado en el mercado'], ['img/ideas/itzel-booth-v1.jpg', 'El stand de ITzel con una maqueta de las casas'], ['img/ideas/itzel-model-v1.jpg', 'La maqueta de las casas y dos sillas para conversar'], ['img/ideas/itzel-prolago-v1.jpg', 'El stand de Pro Lago con una barrera de botellas y arbolitos']],
+        caption: 'Idea en 3D de su stand',
+        points: [
+          ['Almuerzo en ITzel', 'Antes del rodeo, nuestros invitados VIP almuerzan en su tierra al otro lado del lago. Ven los árboles, la península y las casas con sus propios ojos, con usted como anfitriona.'],
+          ['Cruzar el lago en lancha', 'Después del almuerzo, sus lanchas los llevan por el Lago de Ilopango hasta el rodeo, con luz de día.'],
+          ['Su stand de ITzel en el mercado', 'Un stand en el mercado con una maqueta de las casas y dos sillas, para sentarse a conversar con quienes se acerquen.'],
+          ['Pro Lago a su lado, como invitado', 'Justo al lado de su stand, Pro Lago recibe un stand de nuestra parte, como regalo. El rodeo vive en el lago, y queremos ayudar a cuidarlo.'],
+          ['Todo lo que recibe un aliado', 'Su logo en el banner y el sitio, un agradecimiento en el escenario y en X, pases VIP, fotos y clips, un informe de resultados en febrero y primera opción para la edición 3.']
+        ],
+        pkg: { name: 'Almuerzo, lanchas y su stand', price: '$10,000', extra: 'Más el almuerzo y las lanchas', gets: ['Usted es anfitriona del almuerzo VIP en ITzel', 'Sus lanchas llevan a los invitados al rodeo', 'Su stand de ITzel en el mercado', 'Su logo en el banner y el sitio', 'Un agradecimiento en el escenario y en X', 'Pases VIP para su equipo', 'Fotos, clips y un informe de resultados en febrero'] },
+        dates: [['Esta semana', 'Díganos si le gusta la idea, para que haya tiempo de prepararlo'], ['8 de enero', 'Su logo listo para imprenta'], ['Mediados de enero', 'La lista de invitados del almuerzo, el muelle y la hora de llegada']]
+      } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan en el rodeo', why: 'La Frontier es la pickup que manejan los ganaderos de las gradas. Pónganla frente a 2,500 personas en un rodeo salvadoreño en el Lago de Ilopango, con su nombre en los premios.',
       idea: {
         top: 'Lleguen al rodeo con Nissan', eyebrow: 'Nuestra idea para ustedes, Grupo Q', link: 'Ver las tres opciones',

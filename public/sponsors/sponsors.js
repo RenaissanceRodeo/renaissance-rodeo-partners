@@ -28,6 +28,21 @@
         pkg: { name: 'Presenting partner and official vehicle', price: '$30,000', extra: '30 VIP passes', gets: ['Renaissance Rodeo, presented by Toyota', 'The only car brand at the rodeo', 'Your Hilux on show at the gate and by the corral', 'Your name on the main bull riding prize', 'Your own sponsor box in the stand', 'Your logo from the tickets to the stage', 'A moment on the arena mic', 'First choice for edition 3'] },
         dates: [['This month', 'Tell us if you are in, so there is time to prepare'], ['8 January', 'Last day to confirm, and your logo in for print. Only one car brand can be the official vehicle.'], ['Mid-January', 'Where the trucks stand and the prize with your name']]
       } },
+    itzel:      { name: 'ITzel', pick: 'supporting', title: 'The lake is your home. Let the rodeo start there.', why: 'Founders and investors from Plan ₿ Forum come to the rodeo, and ITzel accepts Bitcoin. Let them see the lake from your land first.',
+      idea: {
+        top: 'The rodeo starts at ITzel', eyebrow: 'Our idea for you, Lori', link: 'See the idea',
+        shots: [['img/ideas/itzel-booths-v1.jpg', 'The ITzel and Pro Lago booths side by side in the market'], ['img/ideas/itzel-booth-v1.jpg', 'The ITzel booth with a model of the homes'], ['img/ideas/itzel-model-v1.jpg', 'The model of the homes and two chairs to sit and talk'], ['img/ideas/itzel-prolago-v1.jpg', 'The Pro Lago booth with a bottle barrier and young trees']],
+        caption: '3D idea of your booth',
+        points: [
+          ['Lunch at ITzel', 'Before the rodeo, our VIP guests have lunch on your land across the lake. They see the trees, the peninsula and the homes with their own eyes, with you as their host.'],
+          ['Across the lake by boat', 'After lunch, your boats carry them across Lake Ilopango to the rodeo, in daylight.'],
+          ['Your ITzel booth in the market', 'A booth in the market with a model of the homes and two chairs, to sit down and talk with the people who stop by.'],
+          ['Pro Lago beside you, as our guest', 'Right beside your booth, Pro Lago gets a booth from us as a gift. The rodeo lives on the lake, and we want to help look after it.'],
+          ['Everything a partner gets', 'Your logo on the banner and the site, a thank-you on stage and on X, VIP passes, photos and clips, a results report in February, and first call for edition 3.']
+        ],
+        pkg: { name: 'Lunch, boats and your booth', price: '$10,000', extra: 'Plus the lunch and the boats', gets: ['You host the VIP lunch at ITzel', 'Your boats bring the guests to the rodeo', 'Your ITzel booth in the market', 'Your logo on the banner and the site', 'A thank-you on stage and on X', 'VIP passes for your team', 'Photos, clips and a results report in February'] },
+        dates: [['This week', 'Tell us if you like the idea, so there is time to prepare'], ['8 January', 'Your logo in for print'], ['Mid-January', 'The lunch guest list, the dock and the landing time']]
+      } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan at the rodeo', why: 'The Frontier is the pickup the ranchers in the stands drive. Put it in front of 2,500 people at a Salvadoran rodeo on Lake Ilopango, with your name on the prizes.',
       idea: {
         top: 'Ride in with Nissan', eyebrow: 'Our idea for you, Grupo Q', link: 'See the three options',
