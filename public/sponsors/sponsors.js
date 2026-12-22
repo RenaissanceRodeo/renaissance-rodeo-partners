@@ -17,6 +17,17 @@
     fertica:    { name: 'Grupo FERTICA', pick: 'supporting', why: 'The farmers and ranchers you serve, in one arena, with international guests watching. Join as a supporting partner: your logo on the partner banner, a thank-you on stage, and VIP passes for your clients.' },
     agrosania:  { name: 'Agrosania', pick: 'local', why: 'A Salvadoran family agribusiness at a celebration of the countryside. Join as a local partner, or in kind with your pork for the grill or coffee for the VIP tent.' },
     excel:      { name: 'Excel (Toyota and Mitsubishi)', pick: 'vehicle', why: 'Hilux and L200 are the pickups the cattle trade drives. Be the official vehicle in front of 2,500 people, ranchers and the Plan ₿ Forum crowd: your trucks on show at the gate, and your brand across the rodeo.' },
+    toyota:     { name: 'Toyota', pick: 'presenting', title: 'Toyota at the rodeo', why: 'The Hilux is the pickup the cattle trade drives. Put your name on the whole rodeo: Renaissance Rodeo, presented by Toyota, in front of 2,500 people on Lake Ilopango.',
+      idea: {
+        top: 'Renaissance Rodeo, presented by Toyota', eyebrow: 'Our idea for you, Toyota', link: 'See the offer',
+        points: [
+          ['Your name on the rodeo', 'Renaissance Rodeo, presented by Toyota: on the tickets, the gate arch, the arena banner, the site and every post.'],
+          ['Your Hilux where everyone walks in', 'Every guest passes the gate, where your trucks stand all day. One more stands by the corral, next to the bulls.'],
+          ['Your name on the main prize', 'The bull riding champion wins the Toyota prize, handed over by your team in the arena. Your best customers watch from your own sponsor box in the stand.']
+        ],
+        pkg: { name: 'Presenting partner and official vehicle', price: '$30,000', extra: '30 VIP passes', gets: ['Renaissance Rodeo, presented by Toyota', 'The only car brand at the rodeo', 'Your Hilux on show at the gate and by the corral', 'Your name on the main bull riding prize', 'Your own sponsor box in the stand', 'Your logo from the tickets to the stage', 'A moment on the arena mic', 'First choice for edition 3'] },
+        dates: [['This month', 'Tell us if you are in, so there is time to prepare'], ['8 January', 'Last day to confirm, and your logo in for print. Only one car brand can be the official vehicle.'], ['Mid-January', 'Where the trucks stand and the prize with your name']]
+      } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan at the rodeo', why: 'The Frontier is the pickup the ranchers in the stands drive. Put it in front of 2,500 people at a Salvadoran rodeo on Lake Ilopango, with your name on the prizes.',
       idea: {
         top: 'Ride in with Nissan', eyebrow: 'Our idea for you, Grupo Q', link: 'See the three options',

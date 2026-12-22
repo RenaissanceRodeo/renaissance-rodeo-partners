@@ -17,6 +17,17 @@
     fertica:    { name: 'Grupo FERTICA', pick: 'supporting', why: 'Los agricultores y ganaderos que ustedes atienden, en una sola arena y con visitantes internacionales. Súmense como patrocinador de apoyo: su logo en el banner, un agradecimiento en tarima y pases VIP para sus clientes.' },
     agrosania:  { name: 'Agrosania', pick: 'local', why: 'Una empresa agroindustrial familiar salvadoreña en una fiesta del campo. Súmense como patrocinador local, o en especie con su cerdo para la parrilla o su café para la carpa VIP.' },
     excel:      { name: 'Excel (Toyota and Mitsubishi)', pick: 'vehicle', why: 'La Hilux y la L200 son las pickups que maneja el mundo ganadero. Sea el vehículo oficial frente a 2,500 personas, ganaderos y el público del Plan ₿ Forum: sus pickups en exhibición en la entrada y su marca en todo el rodeo.' },
+    toyota:     { name: 'Toyota', pick: 'presenting', title: 'Toyota en el rodeo', why: 'La Hilux es la pickup que maneja el mundo ganadero. Pongan su nombre en todo el rodeo: Renaissance Rodeo, presentado por Toyota, frente a 2,500 personas en el Lago de Ilopango.',
+      idea: {
+        top: 'Renaissance Rodeo, presentado por Toyota', eyebrow: 'Nuestra idea para ustedes, Toyota', link: 'Ver la oferta',
+        points: [
+          ['Su nombre en el rodeo', 'Renaissance Rodeo, presentado por Toyota: en las entradas, el arco de entrada, el banner de la arena, el sitio y cada publicación.'],
+          ['Su Hilux donde todos entran', 'Cada visitante pasa por la entrada, donde sus pickups están todo el día. Otra más está junto al corral, al lado de los toros.'],
+          ['Su nombre en el premio principal', 'El campeón de monta de toros gana el premio Toyota, y su equipo lo entrega en la arena. Sus mejores clientes ven el rodeo desde su propio palco de patrocinador en las gradas.']
+        ],
+        pkg: { name: 'Patrocinador presentador y vehículo oficial', price: '$30,000', extra: '30 pases VIP', gets: ['Renaissance Rodeo, presentado por Toyota', 'La única marca de vehículos del rodeo', 'Su Hilux en exhibición en la entrada y junto al corral', 'Su nombre en el premio principal de monta de toros', 'Su propio palco de patrocinador en las gradas', 'Su logo desde las entradas hasta el escenario', 'Un momento en el micrófono de la arena', 'Primera opción para la edición 3'] },
+        dates: [['Este mes', 'Dígannos si están dentro, para que haya tiempo de prepararlo'], ['8 de enero', 'Último día para confirmar, y su logo listo para imprenta. Solo una marca de vehículos puede ser el vehículo oficial.'], ['Mediados de enero', 'Dónde van las pickups y el premio con su nombre']]
+      } },
     grupoq:     { name: 'Grupo Q (Nissan)', pick: 'vehicle', title: 'Nissan en el rodeo', why: 'La Frontier es la pickup que manejan los ganaderos de las gradas. Pónganla frente a 2,500 personas en un rodeo salvadoreño en el Lago de Ilopango, con su nombre en los premios.',
       idea: {
         top: 'Lleguen al rodeo con Nissan', eyebrow: 'Nuestra idea para ustedes, Grupo Q', link: 'Ver las tres opciones',
