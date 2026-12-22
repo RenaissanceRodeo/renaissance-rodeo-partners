@@ -52,7 +52,7 @@
           ['Your own box in the stand', 'Bring your best customers as VIP guests and watch from your own sponsor box in the stand, with hats or bandanas with your logo.']
         ],
         pkgs: [
-          { name: 'Official vehicle', price: '$15,000', extra: '10 VIP passes', gets: ['The only car brand at the rodeo', 'Your Frontier on show at the gate and by the corral', 'Your name on the main bull riding prize', 'Your own sponsor box in the stand', 'Hats or bandanas with your logo', 'Your logo on the gate arch, the arena banner and the site', 'Your name from the MC all night'] },
+          { name: 'Official vehicle', price: '$15,000', extra: '10 VIP passes', gets: ['The only car brand at the rodeo', 'Frontier at the gate and the corral', 'Main bull riding prize in your name', 'Your own sponsor box in the stand', 'Hats or bandanas with your logo', 'Logo on the gate arch and banner', 'Top spot on our site, with a link', 'Only your logo opening and closing our video, or on our reels', 'Professional photos for your brand', 'Co-branded social countdown', 'Your name from the MC all night'] },
           { name: 'Prize partner', price: '$10,000', extra: '6 VIP passes', gets: ['Your Frontier on show at the gate', 'Your name on one contest prize, like the Battle of the Night', 'Your logo on the arena banner and the site', 'Several mentions from the MC'] },
           { name: 'Gate partner', price: '$5,000', extra: '4 VIP passes', gets: ['Your Frontier on show at the gate', 'Your logo on the partner banner and the site', 'A thank-you on stage'] }
         ],
