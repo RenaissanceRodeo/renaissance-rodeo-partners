@@ -8,6 +8,6 @@
     "dev": "wrangler dev --ip 0.0.0.0 --port 8789"
   },
   "devDependencies": {
-    "wrangler": "4.169.1"
+    "wrangler": "4.177.0"
   }
 }

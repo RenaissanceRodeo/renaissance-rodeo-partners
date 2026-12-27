@@ -75,6 +75,19 @@ breaks it, so a page that looks fine in a local file can break live. Therefore:
    matches the page: `python3 -I scripts/pages.py print` (needs Python's `qrcode` module and a Chromium
    or Chrome; set `CHROME=/path/to/chrome` if it is not found). Commit the new PDFs with the page.
 
+## Local tools and `npm audit`
+
+The public pages are files on Cloudflare. Visitors do not get Wrangler, Miniflare or `ws`.
+
+Wrangler is pinned at `4.177.0` (from 27 December 2026, with Cameron's OK). That pulls in `ws`
+`8.23.1`, which fixes [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr).
+After `npm ci`, `npm audit` should report 0 vulnerabilities and the tests should pass.
+
+- Do not change `package.json` or `package-lock.json` without asking Cameron.
+- Do not run `npm audit fix --force`.
+- Do not leave `npm run dev` running. It listens on every network address, port 8789.
+- If `npm audit` reports a warning again, stop and tell Francis. Do not force a fix.
+
 ## Do not change without asking Cameron
 
 - `wrangler.jsonc`, above all `name`, `routes` and `account_id`. A deploy takes over any hostname it
